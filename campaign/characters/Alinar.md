@@ -274,5 +274,10 @@ Sharii's argument.
   than being written up front.
 - Appearance details.
 - Does Alinar know Sharii gave up the pull toward magic to follow him?
-- **Who taught the twins Ukuri, and why.** Both brothers speak Dark Elf. Neither
-  has ever thought to ask. Live as of session 2.
+- ~~**Who taught the twins Ukuri, and why.**~~ **CLOSED — user ruling, session
+  10.** `Lanamyr_04_Races.txt` states additional language knowledge is individual,
+  determined by travel and education, not race. **Nothing restricts Ukuri to The
+  Deep; scholars and a slice of the population read it, and Alinar is unremarkable
+  for having it.** The session-9 framing of it as dangerous or unaccountable
+  knowledge is withdrawn. **He reads and writes it. Treat it as ordinary
+  biography and do not reopen it.**

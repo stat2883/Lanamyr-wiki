@@ -2769,3 +2769,346 @@ repeated to a living soul until this minute.*
 
 *Next: a cold room full of paper, an old man who has just been told what his
 life was for, and a sentence nobody in this party has answered yet.*
+
+---
+
+## Session 10 — The Entry
+
+*388 AW. Five weeks. A cold room in Caldalus, a shelf under a bridge, and a gate
+pointed east.*
+
+Nobody answered the sentence. Alinar asked a different question instead, and it
+turned out to be the right one: **if you can't read it, how can you help?**
+
+Oris Caul took it as a compliment, which it was not, and answered it like a
+clerk. He cannot read it and never will. What he has is **when and from where** —
+nineteen roads and nineteen dates, every one entered the week it came in. What he
+has is **the ledger**, written fair twice a year and left in a cut shelf in the
+arch of the Attery bridge toll house, at the height of his hands, wrapped in
+oiled cloth: a hundred and eighteen copies in fifty-nine years, never late, never
+queried, never answered, and he has never once seen the hand that takes it. What
+he has is the ability to walk into rooms a militia officer cannot, because he is
+furniture. And what he has, for the first time in sixty years, is **a shape to
+look for** — sixty years of asking *has anything unlettered come in* without
+knowing what he was asking about.
+
+Ignis asked when the next drop was. The first working week of April. And then,
+because he volunteers his own position before anybody accuses him of anything, he
+said the thing he had worked out while they were still talking: his second
+instruction is *you enter*, he has never put a false line in that book, and what
+had happened to him that morning had no box on any page of it. **The honest entry
+would say so.** He did not know what he was going to write, and asked to be told.
+
+They told him to write the truth. Nothing more, nothing less — so that he would
+not be worth silencing, and so that whoever collects it might come looking at
+them instead of at him. They even offered him the cover of recording that they
+had forced it out of him.
+
+**He refused it flat.** Two hundred and thirty-one years in that book and not one
+false line, two honest mistakes, and he was not going to make the third one his
+own to spare himself. Then he found two faults in what they had asked for and
+mended both: *the nine lines are a form* is a conclusion, and he does not write
+conclusions, so he attributed it — their word, not his finding. And he would leave
+the mountain out as asked, **and enter the fact that he had withheld something**,
+because a hole that looks like ignorance is a lie that hasn't had to say anything.
+
+Nobody in that room pointed out that a sergeant had written almost exactly that
+sentence in a farmhouse kitchen six weeks earlier and signed his own name under
+it.
+
+Seven numbered paragraphs. Their names, their ranks, the date, the nineteen gone
+out of his keeping, and *I told them freely, and they offered me the cover of
+recording the contrary, and I have declined it.* And then, with their leave,
+eleven words at the bottom, under his signature rather than above it — **the
+first question ever asked in that book**: *I cannot read it. I should like to be
+told whether anyone can.*
+
+His own warning about it was the most honest thing anybody said all day. *I have
+a hundred and eighteen copies and fifty-nine years of silence, and nothing else.
+That is a great deal of evidence that nothing will happen and no evidence
+whatsoever about what happens if something does.*
+
+He showed them the river stone and got nothing — *an unmarked stone is not
+unlettered, it is just a stone.* He looked at the shard a long time and said it
+was the hand, certainly, and then went to the box and took out, from under the
+wax board, a piece of pale stone two fingers wide covered in the same writing so
+fine it reads as grain. Dead counter. A river lot off the southern water.
+**Sixty-one years ago.** The second thing he ever took, and he remembers writing
+the line because he was frightened of getting the form wrong.
+
+Then he packed all nineteen himself, one at a time, in oiled cloth, reading each
+old ledger line out loud as he wrapped it, and said: *that box has not been empty
+since before I was born.*
+
+Nobody told him where they were going. He worked out that he had not been told,
+and thanked them for it.
+
+---
+
+Maevis had the stone under two candles by noon. **The shard and the sixty-one-
+year-old piece are the same material, and she signed it** — no bedding, no grain,
+no cleavage, no crystal, same weight to the hand, and a cut that does not chip,
+which stone does. And she refused to name it. *Don't let anybody start calling it
+stone. I've just spent twenty minutes failing to make it behave like stone.* The
+river stone she handed back: an honest, ordinary, boring rock from somewhere else,
+and unrelated to either.
+
+Which means a piece of the thing under that mountain came up a riverboat two
+hundred miles and a watershed away, sixty-one years ago, and an old man bought it
+off a dead-stock shelf for nothing and filed it, and nobody in the world had the
+faintest idea.
+
+Then she sat up all night with his four forms and the party's three, and in the
+morning she had **seven**.
+
+**All seven identical. Character for character, stroke for stroke, break for
+break.** Checked both ways, with the expected matches left until last on purpose
+so she could not be kind to herself. *The old man is right. I did not expect him
+to be and I'd like that written against my name and not his.*
+
+**And not one hand. Seven.** Four materials, seven tools, different depth and
+angle and burr and stroke order on every single one — and no deviation anywhere.
+Which is not a language being written and not anybody remembering. It closed a
+sentence she had said herself in a farmhouse kitchen in December about chips swept
+to the left: *a habit is one man; that is a standard, and a standard has to be
+taught, and taught, and taught again, and not one generation of them has ever got
+it slightly wrong.*
+
+And one board on the end of the table, on its own, face up, refusing to join in:
+the eleven lines, with a half-minute pause in the middle of it and two
+corrections in the body. *Both are originals. Both are true. I have no idea how
+the same people do both of those things, and the only honest thing I can tell you
+is that the eleven-line board is the only thing on this table that somebody*
+**decided.**
+
+---
+
+They gave Vaeroth the whole of it standing, holding nothing back, including the
+part where Alinar had told a crown warrant-holder everything and never flagged it.
+He asked four questions, and the fourth was the one nobody in that cold room had
+thought of.
+
+*And where is the sheet now?*
+
+On the table. In the house. For seventy days. The old man had refused a receipt
+because a receipt would be the only paper in Faelyn saying where the nineteen
+went — and had then written a page naming three soldiers, their ranks, their
+company and a captain, and left it in the same room. *I would not have seen it in
+that room either. I am seeing it in this one because this is a chair and that was
+a conversation.*
+
+No action on the breach. No interference with the entry, and he said he could not
+have interfered if he wanted to. *You have spent his secret to buy his safety and
+I would have taken the same trade.* And on paragraph six, which was his own
+doctrine handed back to him by a stranger he had never met: *that is the sentence
+I have been trying to write since October.*
+
+Then he asked a fifth question, which he never does. **Did you know, standing in
+that room, that you were past what I'd given you?**
+
+*Yes. I did it knowingly.*
+
+He wrote the word down with the date before he answered it. Then he declined to
+ask why, and explained the refusal rather than dressing it up — a reason either
+gets accepted, which licenses the next one, or refused, which makes him a captain
+punishing a man for using judgement he had put in that man's hands in writing. No
+action, nothing in the right-hand column about his character, and one plain
+sentence about what had actually changed: *you are not her. You are sworn and on
+my roll and I could take something off you this afternoon. I'm not going to — and
+the result is that from today I run this company on your judgement rather than on
+my orders.*
+
+And then the same question he put to a druid in that room in December, in the same
+words, on purpose. **What condition would you actually have obeyed?**
+
+He got the same answer he got the first time. *It depends. Every situation is
+different. It's decided on the spot with the best of intentions.*
+
+Two people. Ten weeks apart. Different rooms, no conferring. *The first time I
+thought I was being told something about a person.*
+
+So he did what he did with her, which was to stop listening to the answer and go
+looking in the record — and he found it, and read eight of Alinar's own lines back
+to him out of five months of reports. *Twenty in, twenty out. Forty, then
+fifty-five, then nothing, and the party cannot come and get you. This is the third
+breach and it's nobody's fault but ours. Nobody follows you in.* **Not once this
+winter have you done a thing without naming it in front of the people it costs.
+Until this morning.**
+
+> **Before doing a thing no order covers, say aloud to whoever is present what you
+> are about to do and what it will cost. You may still do it. You will say it
+> first.**
+
+*It is a condition that prevents nothing, and I am going to put it in every order
+I write from now on, because it is the only one the record says will actually be
+obeyed. The difference between the two of you is one sentence, and the sentence is
+not* don't. *It's* **say it first.**
+
+---
+
+They came back after supper and asked for the east.
+
+He said **yes** before he said anything else, and said why: in December he had
+promised that if they asked, they went, and a promise with an extra ask in it is a
+promise with a condition he hadn't written down. Then he shaped it — **not a
+transfer, a relief. Three out, four back.** *Three for four is a letter a clerk
+can act on.* Please send mine back *is not.*
+
+And when they asked whether he wanted to name a leader for the road, he said yes,
+and named Alinar, and then said exactly what it cost: this is also the man who
+takes the shorter answer to end a conversation, and the man who went past an order
+knowingly and had to be asked. *From tomorrow, when you take the shorter answer,
+two other people live inside it.* He would not write a name over a woman sworn to
+nothing without hearing her say one narrow thing out loud first — *when it is two
+seconds and he says a thing, do you do it and argue afterward?* — and he offered
+Sharii one free moment to say something about having the oldest fact about the two
+of them put into a file.
+
+Nobody said anything. **Five weeks later the top line of that order is still
+blank.**
+
+---
+
+The last thing was Mya, on the butt range, shooting badly on purpose.
+
+She got all of it, unprompted, three days after she had stood in a corridor and
+said that if the rule was that anything which could get people killed goes to the
+room, then it ran the length of the corridor and not just her end of it. *Nobody
+made you. That's the rule working, and it took three days, and I'd like it said
+once and then we can stop being pleased with ourselves.*
+
+Then she took the campaign's oldest wrong question away from everybody.
+
+*Nobody signs for him. The king signs.* And a king does not remember — it is
+**brought** to him, in a bundle, with forty other annual formalities, by a
+particular office, at a particular point in the year. **Nine renewals is not nine
+signatures. It is nine times somebody walked into a room carrying it.** That is
+the person, and it will be an office, and it will have a name that sounds like
+nothing at all.
+
+And she would not be the one to ask. *I'm the wrong person to send and I haven't
+changed my mind. Give it to Reyl, or Sarrow, or the captain. It's a question about
+procedure, which is the most boring thing in the world and therefore the only kind
+of question that gets answered honestly in a palace.*
+
+And then the thing that cost them something.
+
+*How long are you going east for?*
+
+Nine weeks ago she read a piece of paper nobody else read properly and found that
+it had no return date on it, and the captain wrote to the palace the same hour and
+credited her by name, and **they have not answered a letter that went across this
+city.** And last night he offered them three bodies for four and all three of them
+said yes, and nobody had put a date on their end of it either.
+
+*We are the company that puts an ending on every line. He has been insufferable
+about it since October and he got it off a nine-year-old with a splint. And in
+nine weeks we have twice volunteered into the only piece of paper in Faelyn that
+hasn't got one.* **Get a date. Not from the palace. From him. So that when it is
+ignored, the ignoring is on a page with his signature under it.**
+
+On whether she was coming, she refused to decide a thing that did not exist yet.
+*Ask me when there's a piece of paper. I'll answer the same day, and I'll answer
+it once.*
+
+---
+
+Five weeks went by.
+
+Thale came home with the rota expired and refused to sit down until he had Ashwell
+in a mouth rather than on paper — and then took it from each of the three of them
+separately, on three different afternoons, writing his own version after every
+one and comparing them, because he has been handed a rehearsed story before. He
+got two things wrong and corrected himself. *Reyl holds the paper and I hold the
+man. If it goes wrong in March it'll go wrong in the gap between us, so I'll write
+to him every fortnight whether there's anything in it or not. Silence otherwise
+has two meanings. Somebody taught me that.*
+
+Maevis slept eleven hours, re-checked the seven cold, and it held. Then she copied
+all fifteen remaining pieces over three weeks, marked every copy in the corner,
+and sent the copies north by courier while the originals stayed south, because
+copies and originals do not travel the same road.
+
+Caul delivered the other four hundred in three instalments with his reliability
+marks on every line. **Nine recurring hands** in that room. Sixty-odd items
+between them; the rest singletons. The largest group is theirs, at nineteen. **The
+second largest has eleven examples across sixty years and every one of them is
+inked** — the one thing he otherwise never takes. He took them because he could
+not name the script. *I have no idea what any of the nine are. I am telling you
+there are nine, which is a different statement from four hundred and unreadable.*
+
+Ordow asked his one question and came back with almost nothing, which is what an
+honest man comes back with. A boarded tenement belonging to an agent for a factor
+who has never seen it. Three people on the street who noticed a man in the doorway
+over a couple of weeks, none of whom thought it worth a second thought, none of
+whom can describe him beyond *ordinary*, one of whom assumed he was waiting for
+somebody at the cooper's.
+
+**And nobody has seen him since the twenty-fourth of January**, which is the
+morning a militia captain walked up that lane in daylight and gave his name at
+the door.
+
+---
+
+The palace answered on the eighteenth of February. Three weeks and three days, to
+cross one city.
+
+Relief approved, three for four, all three named. **Mirrow Ford, twelve days east
+along the Wanderer's Road, report to Captain Ferrow** — whose company it was that
+pulled back into the trees in November while four Stone Giants stood in a field
+and guarded a cart. And Ailwin, Ellisan, Corrin and Kade released **as the line
+permits.**
+
+He read that phrase out loud twice. *Nine weeks of silence and they have sent me
+the same disease in a new coat.*
+
+So he wrote the date himself, over his own signature, into the order and into
+copies to Ferrow and to the palace unasked, exactly as she had told them to make
+him do. **Back in Caldalus not later than the twenty-eighth of March, and the four
+released on the relief's arrival and not at the line's convenience.** *Twenty-four
+days of road for nine days of war. That is what your date costs, and it is the
+date you asked for, and you will be home before his ledger goes on that shelf.*
+
+And: *the four come out the day you walk in. Which means you'll pass them on that
+road coming the other way, or you'll miss them by a day. Fourth time this winter.
+Nobody even remarks on it any more.*
+
+Mya answered the same day, once. **No. She was staying.** Three of them twelve
+days east, a captain sitting on four hundred entries and nine unknown hands, an
+old man walking round the city with a page in a flat case, and in the first week
+of April something that has never answered anything would pick that page up off a
+shelf under a bridge. *The one thing anybody has worked out about that warrant
+came out of my mouth, because I grew up in the building it comes out of. I'm the
+wrong person to ask the question and I'm the right person to be in this city in
+April.* And then the part she said so that nobody would have to wonder: *this is
+the second time I've argued myself out of the east. I want it in the open, and
+then I'd like us to stop talking about it.*
+
+Nobody mentioned who was among the four coming home. She did not either.
+
+---
+
+They marched before dawn on the twenty-fourth of February. Grey and dry and
+bitter. Ordow kitted them in four hours and made all three of them draw rations
+they would not eat, *because it's not rations, it's a heartbeat.* Thale was in the
+yard. Maevis was in the yard with ink on her hands. Wick said something
+unprintable and shook hands with each of them.
+
+Mya stood where she stood in November when four other people went east. Nine feet
+away at the closest.
+
+The wolf went with Sharii, because the wolf cannot do anything else — which quietly
+ended the thing he had asked for in January. The board stays with the quartermaster.
+From now on the only person present at the readings is the one he asked for.
+
+And the captain came down with the order in his hand, signed and dated, with the
+road on it and the destination on it and a return date on it in his own writing,
+and one line still empty at the top of the page.
+
+*Everything on this page has a name and a date except the top line, and I have
+waited five weeks for it. Is there a name at the top of this, or does it go east
+blank — and if it's blank, does everyone here understand that it's blank on
+purpose?*
+
+*Next: twelve days of the Wanderer's Road, a forward camp at Mirrow Ford, four
+people coming the other way, and an order nobody has finished.*

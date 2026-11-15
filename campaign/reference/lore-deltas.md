@@ -800,6 +800,30 @@ the names; and the one line he gave as a father rather than as the king —
 
 **Who that was, and when, is deliberately unresolved. Do not fill it in.**
 
+### ⚠ UKURI — SETTLED BY USER RULING, SESSION 10. NOT a lore delta.
+
+**This is not a candidate bible edit. It is a reading of existing confirmed lore,
+recorded here so the campaign stops inventing around it.**
+
+`Lanamyr_04_Races.txt`, the language note on the Race Appearance Table, already
+says it: ***"Native language acquisition is universal to the race. Additional
+language knowledge is individual — determined by travels, education, and
+experience, not race. Common is widely spoken as a second language across most of
+Lanamyr."***
+
+- **Nothing in the bible restricts Ukuri to The Deep or to Dark Elves**, and
+  nothing prohibits an outsider from knowing it.
+- **User ruling, session 10:** scholars and a small portion of the population read
+  Ukuri. **Alinar is unremarkable for having it.**
+- **The session-9 security framing is struck entirely** — see the correction block
+  at the head of `../sessions/009-unlettered.md`.
+- **CLOSED: who taught the twins Ukuri, and why.** Treat as ordinary biography.
+  The Open Items entry on both character sheets is retired.
+- **Consequence recorded:** the lead-strip translation is **verifiable**, which it
+  was previously written as not being. Teveren Ost is the standing candidate.
+
+**Nothing here needs promoting. Nothing here contradicts `bible/`.**
+
 ### The lead strip and Ukuri in play — session 9, NOT for promotion
 
 A strip of hammered lead, eastern road, May 387, two lines pressed in Ukuri,
@@ -830,9 +854,23 @@ nothing about how the twins know Ukuri has been resolved or written anywhere.
 
 By user request the campaign now dates events in **real-world months and days**
 instead of a running day-count. **Anchor: campaign day 1 = 1 October 387 AW.**
-Twelve months, standard lengths. **The AW year turns at the spring assessment on
-1 April**, which is why January, February and March of the campaign's first
-winter are still 387 AW.
+Twelve months, standard lengths.
+
+**⚠ AMENDED BY USER RULING AT THE CLOSE OF SESSION 10 — THE YEAR TURNS BETWEEN
+DECEMBER AND JANUARY, STANDARD.** So 1 January onward is **388 AW**. The session-9
+rule — that the year turned at Faelyn's spring assessment on 1 April — was a
+retrofit written to keep already-published month references inside 387 AW, and it
+is **withdrawn.**
+
+**The author's reason, and it is the right one:** **AW is the Common Calendar**,
+reset to year zero at the **Battle of Rohl** (2165, 2nd Epoch). A continent-wide
+era-count dating from that battle cannot sensibly be governed by a Wood Elf
+crown's assessment day. **Deriving the year-turn from Rohl's actual date is a
+genuine open lore question** — the date of the battle is undeveloped — and belongs
+in a lore session. Logged below as a candidate.
+
+**Sessions 001–009 keep their `387 AW` labels, including their January dates, by
+explicit user instruction. Do not correct them.**
 
 **This is a table convenience for the players and is explicitly not Lanamyr
 canon.** The bible says nothing about how Alios reckons months and this does not
@@ -852,3 +890,88 @@ propose that it should. Conversion table lives in `../campaign-status.md`.
   hazards are the climb back and the air, not the line.
 - **A Tiny spider has 1 HP**, so any damage at all forces a revert. This is the
   real constraint on spider scouting and was named at the table.
+
+### Campaign NPCs and places added session 10 — NOT for promotion
+
+**Mirrow Ford** — the forward camp on the eastern line, twelve days east of
+Caldalus along the Wanderer's Road. Campaign-invented. The bible confirms the
+eastern front of the Elf War (Dark Elves pressing out of The Deep) and the Road's
+route through Faelyn; it names no settlement there.
+
+**Captain Ferrow** — commands on the eastern line. First referenced in session 5
+(his company pulled back into the trees in November while four Stone Giants stood
+in a field and guarded a cart); on screen for the first time in session 11.
+
+**The Attery bridge toll house shelf** — the cut shelf in the arch, city side,
+under the lamp bracket, where Oris Caul has left a fair copy of his ledger twice a
+year for fifty-nine years. **Campaign-invented city furniture.** The resonance
+with the cut recesses at hand height in the mountain is deliberately
+*unremarked* — it is for the players to notice or not, and **nothing in the bible
+is being claimed either way.** Do not resolve it.
+
+**The nine recurring hands** — of roughly four hundred unidentified items on
+Caul's shelves, nine hands recur; ~60 items between them, the rest singletons.
+The largest group is the mountain hand (19); **the second largest has 11 examples
+across sixty years and all eleven are inked**, which is the one thing Caul
+otherwise never takes. **Entirely campaign-side and entirely open.** The bible
+says nothing about any of this.
+
+### ⚠ Session 10 — the correspondence, established by measurement
+
+- **Seven originals of the nine-line form**, across four materials and at least
+  seven hands and 231 years of entries, are **character-identical** — and were cut
+  by at least seven different people with no deviation. **Which means the form is
+  taught.**
+- **The material of the cubes travelled**: a piece of it entered Caldalus dead
+  stock off a southern river lot **sixty-one years before the Elf War began.**
+- **Campaign-side entirely, and NOT for promotion.** The bible says nothing about
+  what is beneath the Tempest Peaks, and the whole structure — the rings, the
+  cubes, the hand, the quiet ones — is campaign invention occupying ground the
+  bible leaves blank. **It must never be promoted without an explicit decision,
+  and `Lanamyr_08_Open_Questions.txt` should be consulted first, since the hall
+  threads reach toward cosmology.**
+
+### Mechanics and doctrine from session 10 — table material only
+
+- **⚠ LEVEL 6 awarded, advancement deferred** to session 11 by user request.
+- **New standing company doctrine (Vaeroth, 23 Jan 387 AW):** *Before doing a
+  thing no order covers, say aloud to whoever is present what you are about to do
+  and what it will cost. You may still do it. You will say it first.* **Campaign
+  only.**
+- **⚠ CALENDAR SETTLED:** the year turns **between December and January,
+  standard** (user ruling, close of session 10). The whole of session 10 is
+  **388 AW**, the party's hard return date is **28 March 388 AW**, and Caul's entry
+  is **2 April 388 AW**.
+
+### ⚠ WHEN DOES THE AW YEAR BEGIN — a genuine open lore question, for a lore session
+
+**Raised by the author at the close of session 10, and he is right about it.**
+
+The bible confirms: the 2nd Epoch ended at the **Battle of Rohl** (year 2165) and
+**"the Common Calendar reset to year zero."** The 3rd Epoch is **AW — After War.**
+
+So AW is a **continent-wide era-count anchored to a specific battle.** Which raises
+a question the bible has never addressed:
+
+- **What date was the Battle of Rohl?** Currently undeveloped. Only the year exists.
+- **Does the AW year turn on the anniversary of Rohl**, or did the reset renumber
+  years while leaving an older Common Calendar year-start untouched?
+- **Was there a Common Calendar year-start before the reset**, inherited from Harrad
+  or earlier? Harrad formed in 1207 of the 2nd Epoch and dissolved at Rohl, so a
+  Harrad administrative year is a plausible ancestor.
+- **Do regions keep their own administrative years underneath the common one?**
+  Faelyn's *spring assessment* is campaign-invented, but the shape is sound: a
+  kingdom whose crown accreted out of a periodic muster and whose charters and
+  levies land in spring would plausibly run a spring fiscal year regardless of what
+  the Common Calendar does. **Those are two different calendars and the campaign
+  briefly conflated them.**
+
+**Files that would be touched if this is ever decided:**
+`Lanamyr_02_Overview_Cosmology.txt` (THREE EPOCHS — the calendar reset),
+`Lanamyr_05_Kingdoms_History.txt` (TIMELINE, year 2165; possibly KINGS OF HARRAD),
+`Lanamyr_08_Open_Questions.txt` (new entry).
+
+**Campaign-side status:** none of this blocks play. The campaign runs on a standard
+December/January turn by user ruling and that is **table convenience, not a
+proposal.** Nothing here is promoted without an explicit decision in a lore
+session, per root `SESSION_INSTRUCTIONS.md` §5–7.

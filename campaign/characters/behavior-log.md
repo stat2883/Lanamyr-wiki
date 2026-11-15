@@ -2132,3 +2132,272 @@ leaving them blank boards. In Kuldor. And off the southern river. And out of the
 east. For two hundred years."* **Offered help before being asked for it.** And
 gave up the one thing fifty-nine years of instruction told him not to:
 ***"Don't try to read it."***
+
+---
+
+# SESSION 10 — days 115–147 (23 January – 24 February, 387 AW)
+
+> **⚠ RECORD CORRECTION, user ruling in session 10.** The session-9 framing of
+> Alinar's Ukuri as dangerous or unaccountable knowledge is **withdrawn.** The
+> bible states additional language knowledge is individual, determined by travel
+> and education; scholars and a slice of the population read Ukuri; **Alinar is
+> unremarkable for having it and Vaeroth does not care.** Session-9 entries below
+> that record him disclosing it stand as *actions he took* — the disclosure
+> happened — but nothing is to be built on the security reading, and Vaeroth's
+> *"covering you and using you"* line as applied to Alinar is struck.
+
+## Sharii
+
+**S10 — Caul's house.** Present for the whole of the longest exchange of the
+campaign and **said nothing in any of it.** Fifth session running: one question or
+one sentence, or none.
+
+**S10 — the lane, 24 Jan.** **Read the doorway at the end of the lane in passing**
+— repeated visits over days, a man standing square on, nothing dropped, no
+shifting — **without going and looking**, which was the ruling. He produced the
+only piece of hard information anybody has ever got about that doorway and did not
+remark on having done it.
+
+**S10 — the captain's office, 23 Jan.** Watched his brother be asked a fifth
+question, admit a knowing breach, and fail to produce a condition, **and said
+nothing.** Third session running he has stood behind Alinar through something
+significant without speaking.
+
+**S10 — the gate yard, 24 Feb.** **Offered one free moment, explicitly, to say
+something about the oldest fact of his life being written into a file — and did
+not take it.** The offer was made by the captain in advance, with nothing on any
+list, in a yard, specifically so that it would cost nothing.
+
+**S10 — all session.** **Has still not told Alinar** about the wolf's testimony,
+the six feet, or Knight's request. **And the readings now have no quartermaster in
+them**, because Knight travels with him and Ordow does not. He has not raised
+that with anybody either.
+
+### Pattern — observations, not conclusions
+- **Unchanged, five sessions running:** one question or one sentence, then out of
+  the way of the answer. This session the count was zero.
+- **New, s10:** he is the party's only source of physical observation about the
+  doorway, and he volunteered neither the finding's significance nor his own part
+  in it.
+- **Sharpening and now very conspicuous:** the things he does not say are
+  specifically the things about *himself and the people closest to him.* He had a
+  free, costless, pre-announced opportunity and declined it.
+
+---
+
+## Alinar
+
+**S10 — Caul's house.** **Asked the question that unlocked the session** — *if you
+can't read it, how are you able to help?* — inside a minute of the offer, which
+Caul said nobody had done in fifty-nine years.
+
+**S10 — Caul's house.** **Scoped the ask to the nineteen and declined the four
+hundred.** Took the narrower thing. *(Reversed by Vaeroth the next morning, openly,
+with Alinar standing there, and framed as a matter of hands available rather than
+a rebuke.)* **Fourth time he has taken the shorter version to close a thing out.**
+
+**S10 — Caul's house.** Asked for the written provenance of all nineteen and
+specifically asked for it **twice, in two hands**, so he could check it against
+itself.
+
+**S10 — Caul's house.** **Told a crown warrant-holder the entire contents of the
+mountain, knowingly, past what the captain had sanctioned — and did not flag it as
+a breach**, for the first time in the campaign. Then, asked directly: ***"Yes, I
+did it knowingly."*** **Flat. No justification offered, then or since.**
+
+**S10 — the captain's office.** Asked for a condition that would have stopped him
+and **could not produce one.** *"Every situation is different. It is decided on the
+spot with the best of intentions."* Second person in ten weeks to give that answer.
+**Did not argue when Vaeroth found the condition in his conduct instead.**
+
+**S10 — the captain's office.** **ASKED FOR THE EAST.** First time in six sessions
+of standing in front of that board. **The five refusals end here.**
+
+**S10 — the captain's office.** Proposed both handoffs himself, unprompted:
+**Ashwell to Thale** (correct, and amended by Vaeroth, who pointed out a sergeant
+in a village cannot file a boundary) and **Caul to Vaeroth in person**, so that
+protection and custody would not run through three people who were leaving.
+**Third session running he has answered a problem with a structure.**
+
+**S10 — the captain's office.** **Asked whether the captain wanted a named squad
+leader for the road** rather than assuming the party would carry on as it had.
+Was named, and was told to his face what it cost, and did not argue with that
+either.
+
+**S10 — Ashwell handoff, early Feb.** Gave Thale the whole of the Ashwell paper
+**three times on three afternoons**, separately from the other two, at Thale's
+insistence, so it could be checked against itself.
+
+### Pattern — observations, not conclusions
+- **Unchanged:** fence first, number first, adjectives never, result accepted.
+- **New and now load-bearing, s10:** the one thing he has never failed to do —
+  name the act and its cost out loud before moving — **is now written doctrine for
+  the whole company**, derived from his own reports, by a captain who went looking
+  in the record because the answer in his mouth was useless. *Say it first.*
+- **New, s10:** he broke that habit exactly once, and it was the largest
+  disclosure of the campaign, and he offered no reason for it even when invited to.
+- **Unchanged and twice-named now:** he will take the narrower answer to end a
+  conversation, and he does not defend it when it is named.
+
+---
+
+## Ignis
+
+**S10 — Caul's house.** **Asked for the mechanics** of the drop — when, where, how
+— rather than only the date, which is what produced the Attery bridge shelf, the
+oiled cloth, the hundred and eighteen copies and fifty-nine years of unanswered
+silence.
+
+**S10 — Caul's house.** **Showed Caul the river stone and the shard unprompted**,
+to a man she had met an hour earlier, and **accepted a flat negative on the river
+stone as the finding** without arguing it.
+
+**S10 — Caul's house.** **Asked to borrow the nineteen** — the largest material ask
+anybody has made of anyone in the campaign — and asked it as a question with an
+*if you have no use for them* in front of it rather than as a request for
+property.
+
+**S10 — ⚠ Caul's house.** **Ruled that his ledger entry should be honest, nothing
+more and nothing less.** Her stated reasons: so that he is not worth silencing,
+and so that whoever collects the ledger comes looking at the party instead of at
+him. **This is the blank-board experiment aimed at the other end of the chain and
+she did not say so.**
+
+**S10 — Caul's house.** **Offered him the cover of recording that they forced it
+out of him.** Offered a third party a lie that would have exposed the party and
+protected him. *He refused it.*
+
+**S10 — Caul's house.** Told him what his four objects were **immediately, for
+nothing**, the day before — and this session answered his questions about the form
+without ever asking what she got for it.
+
+**S10 — all session.** **Still has not used *Telepathic*** — now through the whole
+of the Caul business as well.
+
+**S10 — the gate yard.** **Did not answer the one narrow question the captain put
+to her** — *when it is two seconds and he says a thing, do you do it and argue
+afterward?* — which is the first time she has let a direct question from that man
+go unanswered. **The order is blank because of it, and he said so in advance.**
+
+### Pattern — observations, not conclusions
+- **Unchanged, ninth session running:** she leads with the thing that weakens her,
+  and she reports negatives as findings.
+- **New, s10:** she now designs for other people's safety rather than for
+  information. The honest-entry ruling is the first thing she has built whose
+  primary purpose was to protect somebody who is not in the party.
+- **New, s10:** she offered a lie — once, to shield a stranger, at the party's
+  expense — and the stranger refused it. **This is the first time she has proposed
+  a falsehood in ten sessions**, and it was aimed away from herself.
+- **Still unanswered:** she was told in October she may leave. **Nobody has raised
+  it since. She is now walking east to a front.**
+
+---
+
+## What NPCs have observed
+
+### Added session 10
+
+**⚠ Oris Caul.** **Answered *how can you help* in five numbered items and none of
+them was translation.** Gave the whole mechanism of the drop unasked — place,
+height, cloth, cadence, a hundred and eighteen copies, never late, never queried,
+never answered, never seen. **Raised his own problem before anybody could:** the
+second instruction is *you enter*, and what happened to him had no box on any
+page. **REFUSED THE OFFERED COVER OF A LIE, flat** — *"two hundred and thirty-one
+years in that book and not one false line; if I put a lie in it to spare myself it
+would be mine, in my hand, at the end."* **Refused to take a receipt** and named
+the reason. **Found two faults in the party's instructions and mended both** —
+attributed the conclusion rather than owning it, and **entered the fact of his own
+withholding so it could not pass for ignorance**, which is Vaeroth's and Thale's
+doctrine arrived at independently by a man who has never met either. **Added
+eleven words and the first question in that book in fifty-nine years**, and warned
+against his own hope in the same breath: *"a hundred and eighteen copies of
+silence and no evidence whatsoever about what happens if something does."*
+**Packed nineteen objects himself, reading each ledger line aloud.** Produced a
+sixty-one-year-old piece of pale stone from under the wax board **unprompted.**
+**Noticed he had not been told where the nineteen were going and thanked them for
+it.** Delivered the list on time, **in two hands, the second deliberately bad with
+his off hand**, having adopted a rule he heard once the day before. **Sat down
+when told that the one observation of his life held against instruments.** Then
+delivered four hundred more entries and the count of **nine recurring hands.**
+
+**Maevis Tarn.** **Signed a match on the material in twenty minutes and refused to
+name the material**, and refused to let anybody call it stone. **Handed back the
+river stone as an ordinary rock** — a clean negative she volunteered rather than
+buried. **Sat up all night on seven samples and checked the expected matches
+last, on purpose**, and then said *"the old man is right, I did not expect him to
+be, and I'd like that written against my name and not his."* **Found the seven
+hands**, which is the finding, and tied it to her own December sentence about
+chips swept left. **Refused to reconcile the eleven-line board against the seven
+and would not write a right-hand column for it.** Volunteered four separate limits
+on her own work and **re-checked the whole thing slept.** Flagged the two lead
+strips as coincidence in her own book, pre-emptively, **for the second time in two
+sessions.** Copied fifteen originals in three weeks, marked every one, and split
+the roads.
+
+**⚠ Capt. Ilyen Vaeroth.** **Asked four questions and then the fourth was the one
+nobody in the room had thought of — *where is the sheet now.*** Took **no action**
+on a knowing breach and explained the refusal in terms of his own paragraph nine
+rather than in terms of mercy. **Declined to ask *why*, and said precisely why he
+was declining.** **Asked the fifth question he never asks**, and wrote the answer
+down with the date before replying to it. **Asked a second person the same
+condition question in the same words on purpose**, got the same answer, and
+**named it as a fact about his company rather than about either person.** Then
+**found the condition in the record instead of the mouth** — eight of Alinar's own
+lines — and wrote the only standing doctrine of the campaign: ***say it first***,
+while naming out loud that it prevents nothing. **Said yes to the east before one
+word of difficulty**, because a promise with an extra ask in it has an unwritten
+condition. **Refused to gather everything into one building** — *"custody is a
+responsibility, not a cupboard."* **Walked up that lane as himself, name and rank
+first sentence, knowing he would be entered in a crown ledger for doing it**, and
+did not go and look at the doorway. **Gave Caul a promise he can actually keep**
+and put the standing instruction in the file in case he dies. **Reversed his own
+officer's decision openly, with him present, and framed it as hands rather than
+judgement.** **Wrote the return date himself over his own signature** when the
+palace sent the same disease in a new coat. **And left the top line of an order
+blank for five weeks rather than fill it in for people who had not spoken.**
+
+**Mya Li.** Received the whole of it unprompted and **named the rule working
+before she said anything about the content.** **Took the campaign's oldest
+question away from everybody**: *nobody signs for him — the king signs, and a king
+does not remember; it is brought to him.* **Nine renewals is nine times somebody
+carried it into a room.** And **refused to be the one who asks**, consistent with
+the twentieth, and named who should. **Found the hole in the relief in one
+question** — *how long are you going east for* — and told them to get the date out
+of the captain and not the palace **so that the ignoring would be on a page with a
+signature under it.** Refused to decide a thing that did not exist yet, answered
+the same day the paper arrived, and **answered once.** **Stayed**, on a reason
+entirely her own, and **named the cost herself** so nobody would have to wonder:
+*"second time I've argued myself out of the east."* **Said nothing about the four
+coming home. Nine weeks and counting, and nobody has remarked on it.**
+
+**Sgt. Serwyn Thale.** **Refused to sit down until he had Ashwell in a mouth**,
+and then **took it from each PC separately on three afternoons and wrote his own
+version after every one and compared them** — *"I've been handed a story once
+before by people who'd rehearsed it."* **Got two things wrong and corrected
+himself.** Named the real failure point — *"Reyl holds the paper and I hold the
+man; if it goes wrong in March it'll go wrong in the gap between us"* — and fixed
+it with a fortnightly letter whether there is anything in it or not, **quoting the
+company's own doctrine back at it.**
+
+**Bellis Ordow.** **Refused to issue for a detachment with no order and no
+destination**, without any unkindness at all. Asked **one** question in a city he
+has lived in for two hundred and sixty years and **came back with almost nothing
+and said so**, including the one detail that cost something: **nobody has seen the
+man in the doorway since the morning a captain gave his name at that door.** Made
+all three draw rations they would not eat.
+
+**Knight.** Travels with Sharii because he cannot do otherwise, **which ends the
+procedure he asked for in January without anybody deciding to end it.** The board
+stays with the quartermaster; the wolf does not. **Nobody has told him anything
+about it.**
+
+**Serry Vane, Teveren Ost, Hesk Brun, Dovin Reyl, Ivell Sarrow** — all offscreen
+this session. **Ost is now a live asset rather than a witness: scholars read
+Ukuri, so the twenty-four hundred is verifiable and he has been honest twice.**
+
+**The quiet ones (unidentified, not to be named).** Offscreen entirely — and
+established, by instrument, to have held nine lines to the stroke across **at
+least seven hands and two hundred and thirty-one years, on four materials, from
+three directions**, which means **somebody teaches it.** And to have produced,
+exactly once, an object with a pause and two corrections in it. *No statblock. Do
+not build one.*

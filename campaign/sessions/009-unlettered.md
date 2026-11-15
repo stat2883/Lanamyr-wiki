@@ -8,6 +8,31 @@ Ashwell → five days of road → **Caldalus**.
 
 **⚠ A PLAYER-FACING CALENDAR WAS ADOPTED THIS SESSION. See the status file.**
 
+> ### ⚠ CORRECTION APPLIED IN SESSION 10 — READ BEFORE USING THIS FILE
+>
+> **The Ukuri security framing recorded below is WITHDRAWN by user ruling.**
+> `Lanamyr_04_Races.txt` states that *"additional language knowledge is individual
+> — determined by travels, education, and experience, not race."* **Nothing
+> restricts Ukuri to The Deep. Scholars and a small portion of the population read
+> it, Alinar is unremarkable for having it, and Vaeroth does not care.**
+>
+> What stands: Alinar read the lead strip, disclosed the ability before
+> translating, named his own eight-day concealment, and gave the limits of the
+> translation. **Those actions happened.**
+>
+> What is struck: that the ability is dangerous, unaccountable or
+> intelligence-sensitive; Vaeroth's refusal to write it for *that* reason; and
+> ***"covering you and using you are the same act — it's now the two of you"*** as
+> applied to Alinar. **He never said it.** *(That line remains true of Sharii from
+> session 2, where it was first said and where it belongs.)*
+>
+> Also struck: Maevis's note that the translation is *"the least verifiable object
+> in my possession — one reader, no second reader in the kingdom."* **A second
+> reader exists. The twenty-four hundred is verifiable.**
+>
+> **CLOSED:** *who taught the twins Ukuri, and why.* An ordinary biographical
+> fact. Do not reopen it.
+
 ---
 
 ## Summary

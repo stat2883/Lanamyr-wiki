@@ -89,6 +89,12 @@ moments, narrated montage across the quiet stretches, and gaps of several months
 glossed over between major actions. Seasonal check-ins ("what did the brothers
 do with those months?") are a natural place to hang leveling.
 
+> **⚠ OPEN AS OF SESSION 10 — the user is considering condensing the campaign's
+> pace, because ten sessions have covered about seven months and 392 AW is the
+> destination.** Not decided, nothing changed. **Do not act on it unilaterally in
+> either direction** — the full note, including the canon beats any compression
+> must respect, is in `campaign-status.md`.
+
 **Session end.** A session ends when the players say they are done for the day.
 At that point the DM writes the session log to `sessions/`, updates
 `campaign-status.md`, and pushes to GitHub so the next session starts clean.

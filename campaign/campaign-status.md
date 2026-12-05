@@ -11,7 +11,39 @@
 > *(Requested at the close of session 7. Applies to every session start unless
 > they say otherwise.)*
 
-**Last updated:** end of **session 10**, which is now **complete**.
+**Last updated:** **session 11 planning conversation** — format and gameplay
+adjustments only. **No play occurred.** Session 10 remains the last played
+session and the resume point below is unchanged.
+
+> ## ⚠ NEW RULES ADOPTED IN THE SESSION-11 PLANNING TALK — ALL LIVE FROM FIRST PLAY
+>
+> Read the files; this is only the index.
+>
+> 1. **⚠ RESPONSE LENGTH IS NOW BUDGETED.** `house-rules.md` → *Response length*.
+>    Narration ~150 words, NPC dialogue 1–3 sentences, combat round ~100 words.
+>    **Lee reads every narrated reply aloud to James and Jamie over the phone.**
+>    OOC replies are exempt but should still be concise.
+> 2. **⚠ RANDOM ENCOUNTERS ARE IN PLAY.** `reference/encounter-tables.md`. Checks
+>    per travel day and per night. **The twelve days east run on Zone A for the
+>    first five days, then Zone B.** The DM may tune counts and anonymous
+>    statblocks freely (§9) — but **not** named NPCs, and **not** after initiative
+>    is rolled.
+> 3. **⚠ DM-ERROR RETCON.** A PC death caused by a mistuned encounter is rewound
+>    out of character. A PC death caused by the player's own choice stands.
+>    `house-rules.md`.
+> 4. **⚠ RESURRECTION IS GATED BY GEOGRAPHY.** *Revivify* never reaches the field;
+>    *Raise Dead* needs the body within ten days and Caldalus is twelve days west
+>    of Mirrow Ford. **The rite itself is reliable — the price is the obstacle.**
+>    `house-rules.md`.
+> 5. **⚠ END-OF-SESSION DEBRIEF.** Run it before writing the session files.
+>    `sessions/feedback.md`, which is also read at session start.
+> 6. **⚠ JAMIE MAY REBUILD AS SHE LEARNS.** Say yes, no cost, no hedging.
+>    `house-rules.md`.
+> 7. **⚠ TIMELINE COMPRESSION: DEFERRED.** Pace stands, downtime narrated, do not
+>    skip months unilaterally. See the block below.
+>
+> **Player names, this conversation:** Lee (Alinar, and Lanamyr's author), James
+> (Sharii), Jamie (Ignis — new to D&D, has never been in a fight).
 
 **No combat. No attack roll. No damage. No deaths. Ten sessions, nine without an
 attack roll.** One die was rolled all session. The session resolved the oldest
@@ -21,10 +53,25 @@ yard with one line of an order still blank.
 
 ---
 
-## ⚠ UNDER CONSIDERATION BY THE USER — CONDENSING THE CAMPAIGN TIMELINE
+## ⚠ THE CAMPAIGN TIMELINE — DEFERRED, SESSION 11
 
-**Raised at the close of session 10. Nothing is decided and nothing has been
-changed. Carry this note forward until the user settles it.**
+**Raised at the close of session 10. ⚠ SETTLED PROVISIONALLY IN SESSION 11: no
+compression. Leave the pace standing, pass downtime narratively, re-evaluate
+after a few sessions.**
+
+**What Lee actually concluded:** the complaint was never really the calendar — it
+was **reply length.** A routine response was running ~565 words, which is four
+minutes of reading aloud over the phone to James and Jamie. The fix being tried
+first is **shorter exchanges and more of them**, with quiet stretches narrated
+rather than played: *"I'm hoping we have shorter replies and responses, but more
+of them. It will feel like more is happening I think."*
+
+Word budgets are in `house-rules.md` → *Response length*. Random encounters
+(`reference/encounter-tables.md`) are the other half of the same fix — travel
+days now have something in them.
+
+**⚠ THE ARITHMETIC BELOW IS SET ASIDE, NOT SOLVED.** It remains true and it
+remains a problem. The original note is kept intact:
 
 The user is considering **compressing the campaign's in-world pace.** The concern
 is arithmetic: **ten sessions have covered roughly seven months** (early August
@@ -46,9 +93,16 @@ played scenes for engagements and consequential moments, narrated montage across
 the quiet stretches, and gaps of several months glossed between major actions,
 with seasonal check-ins as a natural place to hang leveling.
 
-**⚠ WHAT A FUTURE SESSION MUST NOT DO:** do not start compressing on your own
-initiative, and do not quietly keep running at the current pace either. **This is
-the user's call and he has not made it.** If the question comes up, ask him.
+**⚠ WHAT A FUTURE SESSION MUST NOT DO — UPDATED SESSION 11:** do not start
+skipping months on your own initiative. Downtime is **narrated**, which is not the
+same as compressed — the calendar still advances at its real rate. Running at the
+current pace is now **correct** rather than a failure to decide.
+
+**⚠ WHAT A FUTURE SESSION MUST DO:** check the bet and report back. Two numbers,
+at the debrief (`sessions/feedback.md`): **did it feel faster**, and **how many
+in-world days did the session actually cover.** If the felt pace improves while the
+calendar does not move, **say so out loud to Lee** rather than letting it surface
+at session 30. Mya's arc is what is at stake and it is year-anchored.
 
 **Constraints any compression has to respect:**
 - **Year-anchored canon beats cannot move.** Kharis and Mya become serious in

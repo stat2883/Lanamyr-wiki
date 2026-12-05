@@ -47,6 +47,62 @@ This also applies to a question that arrives mid-scene with a clock running.
 Answering it costs the characters no time. The clock does not move until the
 players declare.
 
+### ⚠ Response length — budgets, established session 11
+
+**The user reads narrated responses aloud to the other players over the phone.**
+Length is therefore measured in **time spoken**, not words on a page. At session
+10 a routine reply ran ~565 words — about four minutes of reading aloud — and it
+had become tiresome. Shorter is an improvement, full stop.
+
+| Response type | Budget |
+|---|---|
+| Narration / scene-setting | **~150 words** — under a minute aloud |
+| NPC dialogue | **1–3 sentences per turn** |
+| Combat round, rolls included | **~100 words** |
+| OOC answers to the user | **exempt** — but be concise anyway |
+
+**The failure these replace:** treating every reply as a set-piece. Most scenes
+need a sentence and a question, not three paragraphs and a flourish.
+
+**NPCs need not be long-winded.** A long speech is earned by the moment — Vaeroth
+writing doctrine — not spent handing over a crate. Default to short.
+
+**The OOC exemption is real but is not a licence.** Rules answers, level-up
+walkthroughs and session recaps are not read aloud and may run as long as they
+genuinely need to. The user has asked for concision there too.
+
+Budgets, not hard caps — a load-bearing moment may run over, routine scenes may
+not. **Adopted session 11 as a first pass, explicitly open to fine-tuning.**
+This is separate from the open timeline-compression question in
+`campaign-status.md`, which remains undecided.
+
+### ⚠ DM-error retcon — established session 11
+
+**Two kinds of death, and they are not the same thing.**
+
+- **A PC dies from their own choice** — pushed too far, refused to withdraw,
+  walked into it. **This stands.** Every existing ruling says so and none of
+  them is weakened here.
+- **A PC dies because the DM mistuned the encounter** — that is the DM's
+  arithmetic, not the player's decision, and it gets an **OOC retcon.** Say
+  plainly that the fight was built wrong, name the point being rewound to, and
+  replay from there.
+
+**Lee has confirmed all three players are fine with this** (session 11).
+
+**This is the designated counter to the tuning grant** in
+`reference/encounter-tables.md` §9. Tuning happens before the dice, which means
+a mistuned fight is not visible as a mistake until it has already landed. The
+retcon is how that gets paid for — **not** resurrection, and not by bending the
+world into a shape that makes it fine afterward.
+
+**⚠ IT IS NOT FOR BAD LUCK.** A fight built correctly that goes badly on the
+dice is not a DM error and does not get rewound. The test is simple: *would the
+DM build that same encounter again, knowing what it did?* If yes, it stands.
+
+**Precedent:** sessions 5 and 6 were both retconned, and the OOC rules above
+already treat retroactive correction as normal and welcome.
+
 **Dice.** The DM simulates **all** rolls, for PCs and NPCs alike. Players never
 roll. State results plainly, including bad ones — no fudging in the party's
 favor. (See the lethality ruling in `CAMPAIGN_INSTRUCTIONS.md` §3.)
@@ -89,16 +145,35 @@ moments, narrated montage across the quiet stretches, and gaps of several months
 glossed over between major actions. Seasonal check-ins ("what did the brothers
 do with those months?") are a natural place to hang leveling.
 
-> **⚠ OPEN AS OF SESSION 10 — the user is considering condensing the campaign's
-> pace, because ten sessions have covered about seven months and 392 AW is the
-> destination.** Not decided, nothing changed. **Do not act on it unilaterally in
-> either direction** — the full note, including the canon beats any compression
-> must respect, is in `campaign-status.md`.
+> **⚠ DEFERRED, SESSION 11 — no compression of the in-world timeline for now.**
+> Lee's decision: **leave the pace standing, pass downtime narratively, and see
+> how the next few sessions flow.** His reasoning is that the real complaint was
+> never the calendar — it was **reply length**. *"I'm hoping we have shorter
+> replies and responses, but more of them. It will feel like more is happening I
+> think."*
+>
+> So the live experiment is **shorter exchanges, more of them, downtime narrated
+> rather than played** — not a compressed calendar. **Do not start skipping
+> months on your own initiative.**
+>
+> **⚠ BUT THE ARITHMETIC IS NOT SOLVED, ONLY SET ASIDE.** Ten sessions covered
+> about seven months and the destination is 392 AW. If the felt pace improves and
+> the calendar does not move, **say so out loud** rather than discovering it at
+> session 30. The debrief in `sessions/feedback.md` is where that gets checked and
+> reported; the canon beats any eventual compression must respect are in
+> `campaign-status.md`.
 
 **Session end.** A session ends when the players say they are done for the day.
-At that point the DM writes the session log to `sessions/`, updates
-`campaign-status.md`, and pushes to GitHub so the next session starts clean.
-Avoid ending mid-combat where possible.
+At that point the DM **runs the end-of-session debrief** (see below), then writes
+the session log to `sessions/`, updates `campaign-status.md`, and pushes to
+GitHub so the next session starts clean. Avoid ending mid-combat where possible.
+
+**⚠ End-of-session debrief — adopted session 11.** A short out-of-character
+conversation with all players present about how the session flowed and what to
+adjust. **The DM initiates it and goes first with its own criticisms.** Full
+procedure in **`sessions/feedback.md`**, which is also read at session start
+because it is where the adjustments live. Lee's purpose, in his words: *"a
+genuine attempt at making this the best experience possible for all involved."*
 
 **Party size.** Two PCs is well below 5e's assumed four, which breaks standard
 encounter math. Squadmates are present for most engagements — realistic for
@@ -183,6 +258,79 @@ This is deliberate and load-bearing: the campaign's confirmed ending is that
 **all ten Marauders die.** If the dead could be cheaply recovered, both Kharis
 Ailwin's death and the Marauders' sacrifice lose their weight, and the bible's
 account becomes difficult to explain.
+
+### ⚠ GATED BY GEOGRAPHY, NOT BY GOLD — user ruling, session 11
+
+The session-0 ruling said *rare and costly* and stopped there, which is not
+usable at a table. The gate is **logistical**, and it is the ten-day limit on
+*Raise Dead*.
+
+| Rite | Availability |
+|---|---|
+| ***Revivify*** (3rd, 1-minute window) | **Not available in the field, ever.** Nobody in Vaeroth's company carries it, and a militia this underfunded is not requisitioning 300gp diamonds. Do not place it with a convenient NPC. |
+| ***Raise Dead*** (5th, **10-day limit**, body required) | **The only realistic route.** Reachable at Caldalus — temple or palace level, genuinely expensive, and a favor somebody has to spend on your behalf. |
+| ***Resurrection* / *True Resurrection*** | **Effectively nonexistent.** Not a thing the party can pursue. |
+
+**What the gate produces, which is the whole point:**
+
+- **Die at the front — gone.** Mirrow Ford is twelve days from Caldalus. In
+  winter, with a body, it is over before it starts.
+- **Die in or near Caldalus — there is a conversation to have**, and it costs
+  something real.
+- **Die underground, inside The Deep — gone, with certainty.**
+
+**⚠ WHY THIS PROTECTS CANON WITHOUT A HEAVY-HANDED RULING.** All ten Marauders
+die inside The Deep in 392 AW. **Nobody carries ten bodies out of there in ten
+days.** The logistics enforce the confirmed ending on their own, so the DM never
+has to refuse a resurrection to keep the bible true.
+
+**Distance is the dial, and it tightens by itself** as the war moves east and
+underground toward 392.
+
+### ⚠ THE RITE IS RELIABLE. THE PRICE IS THE WRINKLE. — user ruling, session 11
+
+**Settled: there is no uncertainty in the magic.** An earlier proposal — that
+raising the dead fails unpredictably because no Irridae have been bound to
+Lanamyr since the Sundering — was **considered and declined by Lee.** Do not
+reintroduce it, and do not make it a cosmological matter. **Find a caster who
+can do it and it works.**
+
+**The difficulty is what the caster wants, against a clock that is already
+running.**
+
+> Lee's framing: *"Maybe the caster needs a task done and the 10 day clock is
+> ticking."*
+
+That turns a resurrection into **a scenario with a timer** rather than a
+purchase. The party arrives in Caldalus with a body and some number of days
+already spent on the road; whatever the caster asks for has to fit in what is
+left.
+
+**Four disciplines that keep this honest:**
+
+1. **⚠ THE TASK MUST BE GENUINELY REFUSABLE.** If the answer is obviously yes,
+   it is not a price. It should cost them something they care about — a secret,
+   an object, a favor owed, a position they would not otherwise take — and
+   refusing it has to be a live option that means burying him.
+2. **⚠ AND IT MUST BE GENUINELY POSSIBLE.** Designing a task the party cannot
+   finish in the window is refusing the resurrection through the back door. The
+   geography gate already says no honestly; this must not be used to say no
+   dishonestly.
+3. **The clock is real arithmetic, not atmosphere.** Ten days from the moment of
+   death. Travel to Caldalus comes off the top. State the remaining days to the
+   players plainly and track them.
+4. **A price paid stays paid.** A favor owed is owed afterward, and the DM should
+   collect. Making it retroactively cheap wastes the only thing giving the rite
+   weight.
+
+**DM lever, available and not promised:** *Gentle Repose* adds ten days to the
+window. A cleric in Caldalus willing to cast it turns an impossible run into a
+tight one — which is itself a thing the party might have to go and negotiate
+for, at its own price. Use it or withhold it deliberately.
+
+**Nothing here is pre-written.** The caster, the task and the cost are built when
+and if it happens. Lee's note stands: *there are a number of ways we could play
+that scenario out.*
 
 **If a PC dies:** nothing is pre-decided. The options — pursuing a resurrection,
 or rolling a new character into the same squadron, or taking over an established
@@ -281,6 +429,24 @@ player's hands, which is the point.
   the twins at campaign open.)*
 - **Hit points on level up:** fixed average (6 + Con modifier) for both PCs,
   for all levels going forward. Player decision, applies permanently.
+
+### ⚠ Learning-curve rebuilds — user ruling, session 11
+
+**Jamie (Ignis) has never played D&D and has never been in a fight.** Combat
+starts on the eastern road. It is entirely likely she discovers her build does
+not do what she wanted it to.
+
+**She may change things as she learns.** Spells known and prepared, feat and ASI
+choices, skill picks, fighting approach — raise it, discuss it at the table, and
+adjust. This is not a one-time grace period and it is not a favor being extended;
+it is how a new player is supposed to find her character.
+
+**Lee's framing, verbatim in substance:** he and James are laid back, and there
+is **no risk of friction between players in any scenario.** So the DM should not
+balance these changes against the other two, hedge them, offer them grudgingly,
+or invent a cost. Say yes and move on.
+
+Applies to any future new player on the same terms.
 
 **Characters joining mid-campaign** start at the **party's current level**, not
 at 1. Confirmed for PC3 joining at session 3: she begins at **level 3**,

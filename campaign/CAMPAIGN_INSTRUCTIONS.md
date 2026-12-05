@@ -48,8 +48,19 @@ At the start of every campaign session, before doing anything else:
    structural.
 8. Read the most recent **numbered** file in `campaign/sessions/` for the
    detailed record of the last session.
-9. Skim `campaign/reference/` and `campaign/npcs/` for anything the status file
-   flags as active. **`campaign/npcs/combat-blocks.md` holds the authoritative
+8a. **Read `campaign/sessions/feedback.md`** — the end-of-session debriefs. Short,
+   and it is the file that says **what to do differently.** Adopted session 11.
+8b. **Read `campaign/house-rules.md` in full.** It was already required reading
+   per §5 but was never in this numbered list. **It now carries the response-length
+   word budgets**, which govern every reply from the first line of play — Lee reads
+   them aloud over the phone — plus the DM-error retcon and the resurrection gate.
+8c. **Read `campaign/reference/encounter-tables.md` in full** before any travel.
+   Random encounter checks are rolled **per travel day and per night**, and the
+   file carries the DM's standing authority to tune difficulty and anonymous
+   statblocks. Check `reference/encounter-log.md` for the running calibration
+   before building any fight. Adopted session 11.
+9. Skim the rest of `campaign/reference/` and `campaign/npcs/` for anything the
+   status file flags as active. **`campaign/npcs/combat-blocks.md` holds the authoritative
    statblocks for every named NPC** — read it before running any encounter and
    never improvise numbers that contradict it.
 
@@ -247,7 +258,12 @@ conventions, not just homebrew. Summary of the load-bearing ones:
 - **Feats ON. Multiclassing OFF.**
 - Track only gold and key items. Ignore ammo, encumbrance, spell components,
   Inspiration, alignment.
-- **Resurrection is exceedingly rare, costly, and never a safety net.**
+- **Resurrection is exceedingly rare, costly, and never a safety net** — and as
+  of session 11 it is **gated by geography**: death at the front or underground
+  is permanent, because *Raise Dead* needs the body inside ten days and Caldalus
+  is twelve days west. See `house-rules.md` → *Death and Resurrection*.
+- **A PC death caused by a mistuned encounter gets an OOC retcon**, not a
+  resurrection. See `house-rules.md` → *DM-error retcon*.
 - Squadmates fight alongside the two PCs and are real combatants who can die.
 - NPCs use standard 5e classes and levels, adapted from bible source material.
 - Magni receive additional homebrew mechanics beyond standard classes.
@@ -275,7 +291,15 @@ entry simply becomes a thing he used to do.
 
 Append to it at the end of every session, alongside the two files below.
 
-Three things are written at the end of every session:
+**⚠ FIRST, RUN THE DEBRIEF.** When the players say they are done, hold a short
+out-of-character conversation with all of them about how the session went, before
+writing anything. **`campaign/sessions/feedback.md` is required reading for how
+to run it** — the DM goes first, the questions change week to week, and *"nothing,
+it was good"* is a complete answer. Adopted session 11 at Lee's request. What
+comes out of it goes into the files below.
+
+Then four things are written at the end of every session, and a fifth whenever
+there was a fight:
 
 1. **A numbered file** in `campaign/sessions/` (`001-<short-title>.md`) — the
    detailed DM record: what happened, decisions made, loot, NPC changes,
@@ -285,6 +309,15 @@ Three things are written at the end of every session:
    blocks, no mechanics, no DM notes. Newest entry at the bottom.
 3. **Appended entries in `campaign/characters/behavior-log.md`** — dated
    observed actions for each PC, and anything significant an NPC witnessed.
+4. **An appended entry in `campaign/sessions/feedback.md`** — what the debrief
+   raised, who raised it, and what changed as a result. Short. *"No issues
+   raised"* is a legitimate entry and should be written rather than skipped.
+5. **⚠ On any session with combat — an entry in
+   `campaign/reference/encounter-log.md`**, plus any change to its running
+   calibration table. The DM holds standing authority to tune encounter
+   difficulty and anonymous statblocks
+   (`reference/encounter-tables.md` §9); this file is what keeps that
+   calibrated instead of guessed. Adopted session 11.
 
 The journal is also the fastest way for a future session to recover the shape
 of the story without re-reading every numbered file.

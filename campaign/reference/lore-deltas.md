@@ -116,6 +116,22 @@ setup when the party was two, and never updated when Ignis joined in session 3.)
   death and the Marauders' sacrifice retain their weight.
 - **Recommendation:** Do not promote unless the user wants the bible to take a
   position on resurrection generally. Flag it in a bible session if so.
+- **⚠ EXPANDED SESSION 11 — still campaign-side, still not for promotion.** The
+  ruling is now **gated by geography rather than by cost**: *Revivify* is never
+  available in the field, *Raise Dead*'s ten-day limit plus the need for the body
+  makes death at the front permanent, and Caldalus is the only place the question
+  can even be asked. See `house-rules.md` → *Death and Resurrection*. This is
+  logistics, not cosmology, and contradicts nothing.
+- **⚠ DECLINED, SESSION 11 — the uncertainty wrinkle.** It was proposed that
+  raising the dead fails unpredictably because no Irridae have been bound to
+  Lanamyr since the Sundering. **Lee considered it and said no.** It would have
+  been a claim about how Lanamyr works and it is not one. **The rite is
+  reliable: find a caster and it works.** Recorded here only so it is not
+  proposed a second time. **Nothing to promote — this entry creates no bible
+  candidate.**
+- **The wrinkle is the price instead**, which is pure campaign material: the
+  caster wants a task done and the ten-day clock is already running. Table
+  mechanics, no cosmological content, **never promoted.** See `house-rules.md`.
 
 ### Statistics for Crimson, Sear, and the Bow of the Dales
 - **Established:** Full 5e mechanics — see `magic-items.md`.

@@ -4,7 +4,7 @@ Compact statblocks for running encounters consistently across sessions. These
 are the **authoritative numbers** — do not improvise fresh ones. If an NPC's
 stats change (levels, injuries, gear), update this file.
 
-**Currency:** 387 AW, **after the session-7 level-up (party at 5).** Revise at
+**Currency:** **388 AW, after the session-11 level-up (party at 6).** Revise at
 milestones as the campaign advances.
 
 **⚠ Note on Knight:** the recorded bite is **1d4+3**, scaled from this file's own
@@ -53,10 +53,10 @@ significance is narrative; outshining the PCs mechanically undercuts both.
 ---
 
 ## Knight (Sharii's Companion)
-**Wolf, Beast Master companion** · scales with Sharii's ranger level (**5**)
+**Wolf, Beast Master companion** · scales with Sharii's ranger level (**6**)
 *See `../characters/Sharii.md` for narrative origin.*
 
-- **AC** 14 · **HP** 20 (4 × ranger level) · **Speed** 40 ft
+- **AC** 14 · **HP** **24** (4 × ranger level) · **Speed** 40 ft
 - **STR** +1 · **DEX** +2 · **CON** +1 · **INT** −4 · **WIS** +1 · **CHA** −2
 - **Bite** +5 to hit, 1d4+3 piercing. DC 12 Strength save or prone.
 - **Pack Tactics:** advantage on attacks vs. a creature if another of
@@ -242,6 +242,47 @@ them* — at least one was not drawing on ambient energy at a range of 30 feet.
 
 **Do not build a statblock until the fiction forces one.** If it does, the
 first question to settle is whether they fight at all.
+
+---
+
+---
+
+## ⚠ Horrun, of the Wet Stones
+**Stone Giant** (MM Stone Giant, CR 7) · porter · *See `horrun.md`*
+**NAMED NPC — NOT TUNABLE.** `reference/encounter-tables.md` §9 limit 1.
+
+- **AC** 17 · **HP** 126 · **Speed** 40 ft · Huge
+- **STR** +6 · **DEX** +2 · **CON** +5 · **INT** −1 · **WIS** +1 · **CHA** −2
+- **Saves:** DEX +5, CON +8, WIS +4 · **Skills:** Athletics +12, Perception +4
+  *(passive 14)* · Darkvision 60
+- **Multiattack:** two greatclub attacks
+- **Greatclub** +9, **3d8+6** bludgeoning
+- **Rock** +9 ranged 60/240, **4d10+6** bludgeoning, and a Large or smaller target
+  must make a **DC 17 Strength save or be knocked prone**
+- **Rock Catching** (reaction) · **Stone Camouflage** (advantage on Stealth in
+  rocky terrain)
+
+**These numbers were set before any dice were rolled in session 11 and the fight
+never happened.** They are now fixed. Do not re-tune them.
+
+**⚠ ENCUMBERED WHEN CARRYING.** On a haul he has a hide-and-rope net of grain
+sacks over one shoulder. He must deal with the load before he can fight properly —
+play that honestly, as it was played in session 11, and give up a turn or the rock
+throw for it.
+
+**Note:** he has never been hostile and has no reason to be. He has been fed by
+this party, has given them his name, his holding, his route, his numbers and his
+handover point, and asked to be remembered. **If he ever does fight them,
+something has gone badly wrong and it should be visible in the fiction first.**
+
+---
+
+## Hanwell and the eastern road — civilians, session 11
+**Dorrin Vask** (Dark Dwarf trader), **Hulda** and **Ansel** (smallholders),
+**Orren Lisk** (Hanwell junction), **Edda Sorrel** (Hanwell, wounds and bones).
+All noncombatant. Use **Commoner** (MM 345); Vask's party would travel with hired
+guards — **Guard** (MM 347) — on the Darkened Slopes crossing and not before it.
+Ansel is at roughly 1 HP of a commoner's pool and cannot walk.
 
 ---
 

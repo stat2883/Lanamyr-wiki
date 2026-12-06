@@ -2401,3 +2401,303 @@ least seven hands and two hundred and thirty-one years, on four materials, from
 three directions**, which means **somebody teaches it.** And to have produced,
 exactly once, an object with a pause and two corrections in it. *No statblock. Do
 not build one.*
+
+---
+
+# SESSION 11 — days 147–152 (24 February – 1 March, 388 AW)
+
+## Sharii
+
+**S11 — the gate yard, 24 Feb.** **Did not take the free, pre-announced, costless
+moment** he was offered in January to say something about the oldest fact of his
+life going into a file. The captain looked at him for about a second and a half
+and asked him nothing. **The offer is now closed and will not be reoffered.**
+
+**S11 — the change of watch, night of 25 Feb.** Heard the whole of the handcart
+report and **asked one question** — *"The leg. Blade or crush?"* — and off the
+answer produced the finding the entire sixth day then confirmed from the other
+side: *"Then the big ones aren't the ones doing it. They're the ones carrying
+it."* **Said nothing else for the rest of his watch.** Sixth session running.
+
+**S11 — the road, 26 Feb – 1 Mar.** Walked downwind twice a day for five days for
+a reading **nobody receives.** Six feet every time, unchanged. The procedure the
+wolf asked for in January now has no quartermaster in it and **he has told
+nobody that either.**
+
+**S11 — ⚠ the open country, 1 Mar. HE LIED.** Asked by a Stone Giant how he had
+its language, he invented an injured Giant the brothers had found and nursed back
+to health over a long period, with no name attached. **First recorded lie in
+eleven sessions.** It held. Then, asked whether that Giant came home, **he built
+a second storey on it** and said yes.
+
+**S11 — the open country.** Asked directly who had pushed the Giants back up the
+hill in past generations, **he did not answer, and the not-answering happened
+between them and was noticed.** Then, unprompted, a few exchanges later, **he came
+back and answered it truthfully:** it was the Wood Elves.
+
+**S11 — the open country.** **Told a Stone Giant what its own history meant** —
+that the Wood Elves acted out of fear and ignorance — **and was corrected by it**,
+plainly and without heat: *"It was not ignorance. We came down because we were
+hungry. You stopped us because we were in your country."* **He did not defend the
+earlier version.** At least the sixth time he has told somebody their own position
+and been wrong about it.
+
+**S11 — ⚠ the open country.** ***"There is no need to steal grain to earn the right
+to come down and hunt. Nobody should starve. We can make that happen."*** No order
+covers it, nobody present was told in advance what it would cost, and **he did not
+say it first.** Asked *who are you, that this is yours to give*, **he never
+answered**, and then reduced it to *I'll take it back to our leaders.*
+
+**S11 — the open country.** Introduced the party and asked for the Giant's name
+before asking it for anything else. Offered it more food than it had asked for.
+
+### Pattern — observations, not conclusions
+- **Unchanged, six sessions running:** one question, and then out of the way of
+  the answer. The question this session was four words long and reframed the war.
+- **⚠ NEW, s11, and against his whole record:** he lied, to a stranger, under no
+  compulsion, and then extended the lie when pressed. Ten sessions of handing
+  people the knife, and then this.
+- **⚠ NEW, s11:** he made the largest unauthorised commitment of the campaign and
+  **did not name it first** — which is the exact failure the company's only
+  standing doctrine was written to catch, five weeks earlier, out of his
+  brother's reports.
+- **Sharpening:** he still tells people their own position, and he was corrected
+  this time by a creature with no capacity for abstraction, and still did not
+  defend it.
+- **Unchanged and now very long-running:** he has still not told Alinar about the
+  wolf's testimony, the six feet, or Knight's request.
+
+---
+
+## Alinar
+
+**S11 — the gate yard, 24 Feb.** **Put his hand out for the order and took the
+paper and not the name.** *"That's the whole of the job and none of the name, and
+I think you know it."* **Fifth time he has taken the narrower version to close a
+thing out**, and he did not argue with it being named.
+
+**S11 — the road, 24 Feb.** Answered a Dark Dwarf trader's question honestly,
+**including the part he could not speak for** (*"beyond that to the west, we
+aren't sure"*), and **warned him of Stone Giant activity unprompted** rather than
+trading it.
+
+**S11 — the road, 26 Feb.** Offered to push a stranger's handcart **on the correct
+read that half a day back east was the party's own direction of march and cost the
+schedule nothing.** The offer worked because it was labour and not charity, and he
+appears to have known that.
+
+**S11 — Hanwell.** Asked *"is anybody coming — or am I it?"* by a man at a
+junction, **he answered that he did not know**, having first corrected the hope his
+own opening words had raised. No comfort offered.
+
+**S11 — Hanwell.** **Gave a dated, limited promise and named its limits before
+anybody asked for them** — he would find out why four letters had gone unanswered,
+and not until after the assignment and the return to Caldalus.
+
+**S11 — ⚠ Hanwell.** **SIGNED A STRANGER'S BOARD IN FULL, WITH HIS RANK**, where
+most men would initial — the second time in two months he has done exactly that
+rather than initial. **He was carrying an order with a blank line at the top of it
+against his ribs while he did it.** Nobody in that junction knew.
+
+**S11 — ⚠ the open country, 1 Mar.** **SPENT THE SURPRISE.** With all four of the
+party unseen and a free round available against a CR 7 enemy, **he shouted at it
+in its own language to stop** rather than attack. The decision was his and he
+made it out loud in the open.
+
+**S11 — the open country.** **Caught the discrepancy between two descriptions** —
+grey ones who take the grain, pale ones out of the breathing holes — and asked,
+which produced the clean separation of the quiet ones from the war.
+
+**S11 — the open country.** **Asked permission to follow** rather than simply
+following, and accepted an answer that was neither a yes nor a no.
+
+**S11 — the open country.** Called a Stone Giant **friend**, five months after
+Ashwell, and then kept the only promise in the conversation that was his to keep:
+*"you will be remembered."*
+
+### Pattern — observations, not conclusions
+- **Unchanged:** fence first, number first, adjectives never, result accepted.
+- **⚠ NEW, s11, and unresolved:** he put his name in full on a stranger's board at
+  a junction in a village he will never see again, and would not put it on the top
+  line of his own order. **Noted. No conclusion offered.**
+- **⚠ NEW, s11:** he gave up a tactical advantage worth a full round of combat in
+  order to open a conversation, and did it first rather than discussing it.
+- **Unchanged and now fifth:** he takes the shorter version to end a thing, and
+  does not defend it when it is named to his face.
+- **New, s11:** he is now the only person in the party who has made a promise he
+  can actually keep, and the only one who wrote his name under one.
+
+---
+
+## Ignis
+
+**S11 — the gate yard, 24 Feb.** **Did not answer the captain's one narrow
+question**, a second time, having had five weeks to. **The order went east blank
+and he had said in advance that it would.**
+
+**S11 — the road, 24 Feb.** Bought a hatchet and a whetstone with her own money —
+**the first metal tool anybody in this party has bought in nine months** — and
+**pocketed the five gold a trader paid for Alinar's information.** The only person
+in the party sworn to nothing took the payment for a Faelyn officer's
+intelligence. **Nobody has remarked on it.**
+
+**S11 — her watch, night of 25 Feb.** **Approached four unknown people alone, at
+night, and did not wake the camp.** Her passive Perception is the lowest in the
+party by four points and she was the only one awake.
+
+**S11 — her watch.** **Asked to be shown the contents of the cart rather than
+looking into it.**
+
+**S11 — ⚠ her watch.** Spent *Healing Word*, then **spent *Lesser Restoration* on a
+stranger** — the spell she had put on her list that same morning and never used —
+and took a dying man off the road. Then opened and packed the wound badly, **and
+said so herself, first, before anybody asked.** Tenth session running she has led
+with the thing that weakens her.
+
+**S11 — her watch.** Asked *what did that cost you — I'll not be told it was free*,
+**she answered in a way designed to leave nobody owing her anything.** The woman
+recognised the move, said so, and paid in information regardless.
+
+**S11 — her watch.** **Gave her the ten berries** she had just conjured, for four
+people she had met ten minutes earlier.
+
+**S11 — the change of watch.** **Passed the whole report to Sharii, unprompted,
+flat and in order, at the handover.** The one person in this party who is sworn to
+nothing and has never been read an order kept the company's doctrine without being
+told it existed.
+
+**S11 — Hanwell.** **Gave Hulda her name** when asked for it, by a woman who said
+she would not repeat it to anybody and simply wanted to have it.
+
+**S11 — ⚠ the open country, 1 Mar.** **Walked out of cover toward a twelve-foot
+Stone Giant holding up a single berry, with no language in common, and said
+nothing because she had nothing she could say.** Eight hours after doing the same
+spell for a dying man on a road. **She has now fed both a stranger and an enemy
+out of the same list, in one day, for nothing.**
+
+**S11 — the open country.** **Read an hour of a conversation she could not hear**
+and got more out of it than the man who understood every word of it.
+
+**S11 — all session.** **Still has not used *Telepathic*** — including through an
+hour standing in front of a creature whose language she did not have, which is the
+precise situation the feat exists for. **Sixth separate opportunity.**
+
+### Pattern — observations, not conclusions
+- **Unchanged, tenth session running:** she leads with the thing that weakens her,
+  and reports her own failures as findings.
+- **Unchanged and escalating:** she acts with her hands, and she initiates, and she
+  does it in situations where being wrong would cost her everything.
+- **⚠ NEW, s11:** she now spends real resources on people with no connection to the
+  mission — twice in one day, for nothing, **and the second one was a combatant on
+  the other side of the war.**
+- **⚠ NEW, s11:** she passed information on without being asked to. The doctrine
+  kept by the only person in the party not bound by it.
+- **New, s11:** she is accumulating money while both brothers are broke, and that
+  is now true for the second time, and still nobody has mentioned it.
+- **Still unanswered:** she was told in October that she may leave. **Twenty weeks.
+  Nobody has raised it. She is now six days east of Caldalus.**
+
+---
+
+## What NPCs have observed
+
+### Added session 11
+
+**⚠ Capt. Ilyen Vaeroth.** **Did not ask a third time.** Wrote the blank line
+**into the record as a fact** rather than filling it or arguing about it — *"blank
+at the election of the party and not by omission"* — dated, signed, read aloud
+while he wrote it. **Named the cost exactly once** and did not repeat it: *"At two
+seconds, there is nobody."* **Held the order out without specifying to whom**, and
+reduced the whole five weeks to one procedural question — *that paper has to be in
+a hand when it reaches Ferrow; whose?* Told the man who took it precisely what he
+had taken: *"the whole of the job and none of the name."* And **closed a standing
+offer by not making it** — he looked at Sharii for a second and a half and asked
+him nothing.
+
+**⚠ Mya Li.** **She spoke.** In November she stood nine feet away in that yard for
+four minutes while four people went east and said nothing to anybody. This time
+she said one thing, once, and **did not follow them to the gate to say it twice:**
+***"Twenty-eighth of March. I'll be in this yard."*** *Do not resolve this for her.
+Nobody mentioned the four coming home. She did not either. Ten weeks.*
+
+**Sgt. Serwyn Thale.** Said *lads*, which from him is a speech.
+
+**Maevis Tarn.** In the yard before dawn with ink on her hands, and got some of it
+on Ignis's sleeve gripping her arm.
+
+**Bellis Ordow.** Kitted them in four hours and made all three draw rations they
+would not eat. **Had their back pay sitting on his book and reminded them it was
+there**, which is the whole of his trade.
+
+**Knight.** **Six feet, twice a day, five days, unchanged** — after the longest
+stretch of ordinary road the party has walked all campaign. **Came to within six
+feet of Ignis unbidden on her watch, stopped exactly there, and made no sound, and
+nobody else woke.** At the handcart **he looked at the cart and not at the people.**
+On the sixth day **his head came up before Sharii's.** Nobody has told him anything
+about the procedure ending.
+
+**⚠ Dorrin Vask** *(new — Dark Dwarf trade party, westbound)*. **Gave his name
+before he was asked for it.** Volunteered the state of the road for nothing,
+because road information costs a trader nothing. **Counted the traffic for four
+days and knew the ratio had reversed since the autumn.** Settled a bundle price in
+four seconds without ceremony or favour. And then **refused to let a payment and a
+sale be in the same breath** — *"That's the sale. This is separate — I'll not have
+the two in one breath... I don't carry debts west."* **Paid five gold for
+intelligence because not paying for it would have been theft**, and had the
+consequence written on a board by one of his own before he said another word to
+anybody.
+
+**⚠ Hulda** *(new — a smallholder's wife, east of the Hanwell turn)*. Asked the
+only question she wanted answered and asked for it **unkind** — *"honest answer,
+not a kind one."* **Pulled the blanket off her husband herself** rather than let
+somebody ask twice. **Refused to be thanked and refused to let it be free** —
+*"What did that cost you. I'll not be told it was free."* **Recognised a deflection
+for what it was, said so, and paid anyway in the only currency she had**, which was
+everything she knew about the night her holding was emptied. Her goodbye was four
+words. Then she asked for a name she promised not to repeat to anybody, **because
+she wanted to have it.**
+
+**Ansel** *(new)*. Nine days in a handcart, four of them walking first. Went out
+when he heard them and was put down with one blow and **stepped over.** Said *thank
+you* to somebody who was not there, and then, lucid for the first time in four
+days, looked at a Tiefling and said *"You're not one of ours."*
+
+**⚠ Orren Lisk** *(new — Hanwell junction)*. **Not an official of anything.** The
+village put him at the junction because somebody had to stand there. **Kept losing
+the count and kept starting again**, in a village of a hundred and ninety holding
+two hundred and forty. **Took the worst case he had seen all day without
+hesitating.** Absorbed *I don't know whether anyone is coming* better than most men
+would. Found the sentence for the whole thing — *"Nobody's being murdered out
+there. They're being emptied. It's different and I can't make it sound as bad as it
+is."* **Has written four times to the assessment office**, because it is the only
+crown office his village has ever had a letter from, **and had nothing back.**
+Valued a month at exactly what it was worth: *"I've had five of them with nothing
+in them at all. I'll take a month."* And then: ***"Put your name on it... A thing
+nobody signed isn't a thing."***
+
+**Edda Sorrel** *(new — Hanwell)*. Does wounds and sets bones, competently, and is
+four days behind. Looked at another healer's packing and said *who did this*, and
+then *"right, well, it's not the worst I've had today."*
+
+**⚠ HORRUN, OF THE WET STONES** *(new — Stone Giant, porter)*. **Stopped mid-stride
+at four words in his own language.** **Set nine grain sacks on the ground and stood
+up with both hands empty**, meaning it as both a courtesy and a threat. **Gave his
+name and his holding when asked**, and then worked out unprompted what that meant
+and said it with no weight on it: *"You will have that for two hundred years. I
+will be gone in thirty."* **Let a lie pass and said out loud why he was letting it
+pass** — *"the ones who go down and do not come up again are not spoken of; there is
+no name to give back to you."* **Answered every question he was asked, in order,
+without once treating anything as a secret**, because nobody has ever told him
+anything was. **Corrected a Wood Elf's reading of Wood Elf history and was right**
+— *"It was not ignorance. We came down because we were hungry."* **Had nowhere to
+put being told who his enemy was**, and said so. **Asked the one question nobody
+answered:** *"And who are you, that this is yours to give?"* **Then supplied the
+mirror of the problem himself** without any idea it was one — nobody can speak for
+a Stone Giant but himself. **Took a berry from a stranger's hand as a courtesy and
+stopped expecting to need his hands.** Said *I would be stupid to say no.*
+**Crouched to look at nine characters scratched in frozen mud and said "we do not
+make marks."** Volunteered the rule his people keep about the breathing holes and
+that **he does not know why they keep it.** Gave a count he had kept over nine
+trips — *four, every time… six, the last two.* And asked for one thing in the whole
+of it: ***"My name is still Horrun. Of the Wet Stones. Say it where it is written
+down."***

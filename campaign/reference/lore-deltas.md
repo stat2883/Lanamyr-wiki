@@ -991,3 +991,132 @@ a question the bible has never addressed:
 December/January turn by user ruling and that is **table convenience, not a
 proposal.** Nothing here is promoted without an explicit decision in a lore
 session, per root `SESSION_INSTRUCTIONS.md` §5–7.
+
+---
+
+## Added session 11
+
+### ⚠ STONE GIANT CULTURE — campaign-invented, FILLS GAPS THE BIBLE LEAVES OPEN
+
+`Lanamyr_04_Races.txt` records Stone Giant **Magic Minimal, Technology Minimal,
+Cohesion Low**, disposition *"aloof and dismissive when fed; dangerous when
+crowded"*, origin Tempest Peaks, lifespan 50, and explicitly leaves
+**language (they have one, unnamed)**, **appearance**, and **clan structure
+UNDEVELOPED**. `Lanamyr_08_Open_Questions.txt` lists all three as standing
+targets. Everything below was built in play on 1 March 388 AW and contradicts
+nothing confirmed.
+
+- **Names are a name plus a holding.** *"Horrun. Of the Wet Stones."* From a people
+  with clans and no kingdom in any epoch, that pairing is the whole of an identity.
+- **Appearance as played:** twelve feet, grey as the ground, flat heavy features,
+  no metal anywhere, a shaped club through a belt of twisted hide. *(Note the MM
+  puts stone giants nearer eighteen feet; twelve was used at the table and is now
+  consistent within the campaign.)*
+- **⚠ THEY DO NOT SPEAK OF THE ONES WHO GO DOWN THE HILL AND DO NOT COME BACK UP.**
+  *"There is no name to give back to you. I would not have one either."* A culture
+  with fifty years, no writing and no institution has no mechanism for
+  memorialising its missing.
+- **⚠ THEY KEEP RULES AND LOSE CAUSES.** Three inherited rules, each held exactly
+  and with no reason attached: *do not go to the breathing holes*; ***"the low
+  country answers"*** *(which means Wood Elf magic, and he does not know that)*;
+  *do not go in under the trees where the paths are above you* (the canopy).
+- **⚠ *"WE DO NOT MAKE MARKS."*** No writing of any kind, consistent with Minimal
+  technology. He did not recognise the mountain hand and has never seen written
+  characters.
+- **Holding scale as played:** thirty-two mouths, nine of them small; eight
+  hunters; six of them hauling grain for the war at any one time.
+- **⚠ THE HUNTING FAILED BEFORE THE RECRUITMENT.** *"We were hungry before anybody
+  came."* The deer thinned, then the boar, then the high ground went *"quiet like a
+  thing holding still."* His holding moved down twice in his life and found worse
+  ground both times. **This dovetails with the torn-eared wolf's session-6
+  testimony that something in the ground emptied the mountain in steps** — two
+  witnesses, two species, same phenomenon, neither aware of the other.
+
+**⚠ HANDLE WITH CARE — THE BEST PIECE AND THE MOST DANGEROUS ONE.** The Giants
+will not go near the eleven vents and **cannot say why.** That answers the
+session-5 finding that nothing has ever walked on the warmest, greenest ground on
+that mountainside in deep winter — the party had assumed the mountain was simply
+empty of animals. **And it is structurally the same object as Maevis's session-10
+finding about the nine lines:** a standard held exactly across generations by a
+people who cannot account for it. Two peoples on one mountain, each keeping
+something taught, neither able to explain it. **This is promotable material and
+should not be promoted casually, because it reaches into the hall threads.**
+
+### ⚠ THE STONE GIANT LANGUAGE — IS NOW SPOKEN BY TWO PCs, AND IS STILL UNNAMED
+
+`Lanamyr_04_Races.txt` confirms Stone Giants have a native language and never
+names it; `08_Open_Questions.txt` lists it as UNDEVELOPED. **At the session-11
+level-up both brothers took Giants as a Favored Enemy and took that tongue as the
+Favored Enemy language.** It was referred to descriptively at the table and
+**deliberately not named**.
+
+- **Candidate bible edit: give the Stone Giant language a name.** A lore session's
+  decision, not the table's.
+- **Live campaign consequence:** two Wood Elf rangers on an active front can now
+  understand and be understood by Stone Giants. **Ashwell happened because nobody
+  in that valley could ask two Giants anything.** This is a capability the kingdom
+  has never had in twenty-four centuries of raid cycles.
+
+### ⚠ DRACONIC / THE DRAGON TONGUE — THE PLACEHOLDER IS NOW UNUSED
+
+The existing entry above on *Draconic as the dragon language — placeholder only*
+stands as a bible question, but **the campaign no longer has a speaker.** Sharii's
+Favored Enemy: Dragons was **retconned away at 6th by user ruling in session 11**,
+taking Draconic with it. **Consequence: the open table question of whether Ignis's
+Obsidian Dragonborne tongue and Sharii's dragon tongue were mutually intelligible
+is moot and closed.** The dragon *affinity* survives as fiction with no mechanical
+peg (option (b), user ruling) and is **not** promotable — it never was.
+
+### Militia pay in Faelyn — campaign ruling, NOT for promotion
+
+Raised OOC in session 11 after ten sessions in which two PCs sat at 0 gp.
+**Ruling:** the militia pays, badly. Board, arms, kit and rations are **found**;
+the cash is nominal, in arrears, and payable **in Caldalus only**, through the same
+underfunded office Alinar fought for forty days of flour. Enlisted soldiers draw a
+wage; **Ignis, who is sworn to nothing and attached rather than on the roll, draws
+disbursements instead.** Grounded in confirmed lore — Faelyn fields a militia and
+not a standing army, and Wood Elf metalworking is a magical profession, so coin is
+scarcer in Faelyn than in Fardar or Kuldor. **Campaign mechanics only. Never
+promoted.**
+
+### Campaign NPCs and places added session 11 — NOT for promotion
+
+**Horrun, of the Wet Stones** (Stone Giant porter — full file `npcs/horrun.md`);
+**Dorrin Vask** (Dark Dwarf trade party, westbound for Caldalus and the Slopes);
+**Hulda** and **Ansel** (smallholders from east of the Hanwell turn); **Orren
+Lisk** (Hanwell junction, a board and a bad count); **Edda Sorrel** (Hanwell,
+wounds and bones). Places: **Hanwell** (junction, mill, forty-odd buildings, a
+hundred and ninety residents, ~240 bodies in it on 26 Feb 388), **the Sedgers'
+holding**, **the cut** two days east of the sixth day's camp where the grain is
+handed over. All invented for play.
+
+### ⚠ THE EMPTYING — campaign-side, and it is the war's logistics
+
+Holdings east of Hanwell are being **stripped of stores and nothing else**: grain,
+salt, oil, crock cellars. **Nothing burned, no livestock taken, nobody chased**,
+and the people who got in the way were put down and **stepped over** rather than
+finished. Three steps closer since the autumn. **Two sizes of attacker, nearly
+silent.** The Giants are the haulage and do not eat any of it; the recipients are
+grey, talk, carry metal and do not come out in the day.
+
+**This is campaign structure built on confirmed lore** — the bible's probing years
+of 387–391 are mixed Dark Elf and Giant units, and session 5's four Giants standing
+in a field guarding a cart was already *a load under guard* rather than plunder.
+**It also reaches the lead strip** — twenty-four hundred, half measure, thirty
+days, eighth road, *they are not told* — and Vaeroth's unanswered October letter
+asking how many mouths. **Not for promotion. It is the campaign's own war, not the
+bible's.**
+
+### Mechanics and rulings recorded session 11 — table material only, never promoted
+
+- **Underdark allowed as a Natural Explorer terrain**, outside the 2014 PHB list,
+  by DM offer, on the ground that the campaign's confirmed endpoint is underground.
+- **The handaxe is not a druid weapon.** Ignis's hatchet is ruled a **tool**; she
+  swings it without proficiency. The druid metal taboo covers armour and shields
+  only.
+- **A three-way watch still permits a long rest.** Late-winter nights are long
+  enough.
+- **Goodberry potency is 24 hours and was enforced**, which is why nine berries
+  could provision a Giant's walk east and not his walk back.
+- **Prepared-spell and slot corrections at druid 6**: prepared is Wis mod + druid
+  level (**9**), and slots become **4/3/3**. Both campaign files had this wrong.

@@ -3112,3 +3112,343 @@ purpose?*
 
 *Next: twelve days of the Wanderer's Road, a forward camp at Mirrow Ford, four
 people coming the other way, and an order nobody has finished.*
+
+---
+
+## Session 11 — The Wet Stones
+
+*388 AW. Five days. A gate yard before dawn, a handcart on a road at night, and
+the first conversation anybody in Faelyn has ever had with a Stone Giant.*
+
+Nobody put a name at the top of the order.
+
+The captain had waited five weeks for it and he did not ask a third time. He
+turned the page against his forearm, took out his own pen, and wrote at the foot
+of it that the top line was blank at the election of the party and not by
+omission — dated, signed, read aloud while he wrote. Then he said the cost once
+and did not repeat it either. *There is nothing on that page standing between any
+of you and anything that happens on that road. At two seconds, there is nobody.*
+
+Then he held it out without saying to whom, and asked the only question left:
+that paper has to be in a hand when it reaches Ferrow. Whose?
+
+Alinar put his hand out. *That's the whole of the job and none of the name, and I
+think you know it.* And then he looked at Sharii for about a second and a half
+and asked him nothing at all, which closes a thing that was offered freely in
+January and will not be offered again.
+
+They went out through the gate in the dark. Thale said *lads*, which from him is a
+speech. Maevis got ink on Ignis's sleeve gripping her arm. And Mya stood at nine
+feet, in the same spot where she stood in November and said nothing to anybody —
+except that this time she said one thing, and did not follow them to the gate to
+say it twice.
+
+*Twenty-eighth of March. I'll be in this yard.*
+
+---
+
+Four hours out they met nine Dark Dwarves coming the other way with two carts, and
+a man called Dorrin Vask who gave his name before anybody asked for it.
+
+Road's good five days, he said. After that it's good and it's empty, which is
+worse. They'd turned off at Hanwell and come the long way round — not for danger,
+for custom. *Nobody east of there buys an axe any more, because the men who buy
+axes have come west.* And four days of counting on that road: everything going
+east walks, everything coming west is in a cart, and in the autumn it was the
+other way about.
+
+Alinar told him honestly about the road from Caldalus, admitted he couldn't speak
+for the west, and warned him there'd been Giants about in recent months. Vask
+asked four flat questions, said *three more over the crossing* to one of his own,
+and had it written on a board. Then he settled the hatchet and whetstone in four
+seconds and counted out five gold separately, and would not let the two things be
+in the same breath. *That's the sale. This is separate. You've told me a thing
+that changes what I hire at Caldalus. I don't carry debts west.*
+
+---
+
+Second night, second watch. A lamp coming west along the road hours after anybody
+in a settled kingdom is still walking, and four people pushing a handcart with no
+animal on it. They saw the fire and did not change direction and did not call out.
+
+The oldest put her end of the shaft down and asked how far Hanwell was —
+*honest answer, not a kind one* — and the honest answer was that Hanwell was
+behind her. They'd walked past the junction in the dark.
+
+Then she pulled the blanket off the cart herself, because Ignis had asked and
+because there was apparently nothing left in her for managing it. A man called
+Ansel, nine days in that cart, four of them walking before that, grey and
+sweating through in weather that was freezing the ruts. Knight came up to within
+six feet of Ignis, stopped exactly there as he has stopped exactly there since
+January, and looked at the cart rather than the people. The smell arrived a second
+after that.
+
+What was killing him wasn't in the leg any more. It was in him, and no amount of
+patching the wound was going to touch it. So she spent the spell she had put on
+her list that same morning and had never used, and over about ninety seconds the
+heat went out of the leg under her hands and the man stopped dying. Then she
+opened the wound properly and made a worse job of it than she wanted to, on a
+frozen verge by lamplight with a herbalism kit, and said so herself before
+anybody asked. He keeps the leg. It will be a bad leg.
+
+Hulda would not be thanked and would not have it be free. *What did that cost
+you. I'll not be told it was free.* And when Ignis gave her an answer designed to
+leave nobody owing anything, she recognised the move and paid anyway, in the only
+coin she had.
+
+They were not attacked. Their holding was **emptied** — grain, salt, the crock
+cellar, in one night, in the dark. Nothing burned. No animals taken. Nobody
+chased. Ansel went out when he heard it and something put him down with one blow
+low on the leg and **stepped over him**, and did not come back to finish him. She
+never saw them properly. What she will say is that there were two sizes of them,
+and that they were almost silent, and that she has never heard of anybody being
+robbed quietly. Third time since the autumn. Her place, the Sedgers', and the
+mill.
+
+Ignis passed all of it to Sharii at the change of watch, unprompted, flat and in
+order. He asked one question.
+
+*The leg. Blade or crush?*
+
+Blade. Something edged, driven in low and once, by something the size of a person.
+
+*Then the big ones aren't the ones doing it. They're the ones carrying it.*
+
+He didn't say anything else for the rest of his watch.
+
+---
+
+Hanwell was half a day back east, which was the party's own direction, so Alinar
+put himself on a shaft and pushed. Hulda took that without a flicker, because it
+was labour and not charity.
+
+There were more carts standing in that village than it had houses. A man called
+Orren Lisk was out at the junction with a board counting them in, and he kept
+getting the arithmetic wrong because he kept starting again. He is not an official
+of anything. The village put him there because somebody had to stand there.
+
+He took Ansel at once, into a byre with eleven other people and a lamp, and there
+is a woman in Hanwell called Edda Sorrel who does wounds and is good at it and is
+four days behind. She looked at the packing and said *who did this*, and then
+*right, well, it's not the worst I've had today.*
+
+Hulda's goodbye was four words and a question. *Right. That's that.* And then:
+*What's your name, lass? I'll not tell it to anybody. I'd just like to have it.*
+
+Lisk had been saving a question for the first militia to come through, and he
+asked it. *You're a soldier. Is anybody coming — or am I it?* Alinar told him the
+truth, which was that he didn't know, and then asked what had happened here.
+
+It started in the autumn a long way east and has come closer in three steps he
+can date. Every time it's the stores. Never the livestock, never the houses,
+nothing burned. The ones who got in the way were put down and left where they
+fell, and two of them lived. *Nobody's being murdered out there. They're being
+emptied. It's different and I can't make it sound as bad as it is.* A hundred and
+ninety people live in Hanwell. He thinks two hundred and forty were in it that
+night. He can't hold the count because they keep moving west while he's writing.
+
+And he has written four times and had nothing back, because he sends it to the
+assessment office — the only crown office his village has ever had a letter from.
+Four letters about armed robbery, filed with a clerk who handles crop returns.
+
+Alinar promised to find out why, and promised it for after the assignment, after
+Caldalus, not before — and said so plainly rather than making it sound like more.
+*Twenty-eighth of March is a month,* Lisk said. *I've had five of them with
+nothing in them at all. I'll take a month.*
+
+Then he held the board out. *Put your name on it. Not for me — I'll remember you.
+For whoever's standing here if I'm not. A thing nobody signed isn't a thing.*
+
+Alinar signed it in full, with his rank, where most men would put two letters.
+Nobody in that junction knew there was a folded page against his ribs with a blank
+line at the top of it.
+
+---
+
+Vask was right about the fifth day. The villages stop, then the smallholdings
+stop, and by the evening of the fifth the road is good and graded and completely
+empty and nothing has come the other way in nine hours.
+
+Twice a day on that road, morning and the hour, Sharii walked downwind of Ignis
+and the wolf gave him the number, and it was six feet every single time. There's
+no board out there and no quartermaster to put it on. He has told nobody.
+
+---
+
+On the sixth day, late in the morning, something was walking east across open
+country four hundred yards north of the road. Twelve feet of it, grey as the
+ground, unhurried, with a net of hide and rope over one shoulder and eight or nine
+grain sacks lashed into it.
+
+They had the whole of it. Pass Without Trace, the wind behind them, a wolf and two
+rangers and nobody who had seen them. They got round behind it unseen and they
+could have had the first round for nothing.
+
+Sharii put an arrow on the string and did not fire it, and Alinar shouted at it
+in its own language to stop where it was.
+
+It stopped mid-stride — not the stop of a thing deciding, the stop of a thing that
+has heard something it has no shelf for. Then it found them, took its time about
+it, swung the net off its shoulder and set nine sacks on the ground, and
+straightened up with both hands empty, which was plainly meant as both a courtesy
+and a threat.
+
+*How do you have that.*
+
+Four words, and the brothers understood every one of them, and Ignis understood
+none of it and spent the next hour in a conversation she could not hear.
+
+---
+
+**Horrun. Of the Wet Stones.** A name and a holding, which from a people of clans
+and no kingdom is the whole of a person. He gave it when he was asked, and then he
+worked something out and said it with no weight on it at all.
+
+*You will have that for two hundred years. I will be gone in thirty. Nobody who
+knows it now will be alive to say it.*
+
+Nothing drove his people out of the mountains. *The hunting went.* The deer
+thinned and then the boar, and then the high ground went quiet — *quiet like a
+thing holding still* — and his holding moved down twice in his life for better
+ground and found worse both times. *We were hungry before anybody came.*
+
+And then somebody came. Not a Giant; he held a flat hand at his own chest height.
+He wasn't there himself, but his chief was, and the ones who were there do not
+argue about what they saw. *It made fire that was blue, and nothing we did
+mattered. It said the forest would be ours. It said it would come back with more.*
+
+He didn't take the grain. It was in the net when it was put in his hands. He walks
+east, hands it over at a place, walks back empty, and this was the ninth time.
+Six of them carry from his holding, and he passes others on the road who aren't
+his, and they do not speak when they pass. He gives it to thin grey ones who talk
+and carry metal and do not come out in the day.
+
+*None of it is ours. I have not eaten a full thing in eleven days.*
+
+So Ignis walked out of the treeline toward a twelve-foot Stone Giant holding up a
+single berry, and said nothing, because she had nothing she could have said. He
+took it with two fingers and ate it as a courtesy. Then his body told him something
+his head had no account of, and everything about how he was standing changed — not
+friendlier. Unguarded, the way a thing stands when it has stopped expecting to need
+its hands.
+
+*It was enough. One. I do not understand it.* And then, looking at the nine still
+in her hand: *I would be stupid to say no.*
+
+---
+
+Alinar noticed that the grey ones and the pale ones were two different
+descriptions and asked.
+
+*No. Not the same. Not one bit the same.* The pale ones are taller than any of
+them, white as a fish belly, carry nothing ever, and do not speak and never have.
+They come out of the breathing holes on the high ground and they go back down and
+that is the whole of what they have ever done.
+
+*The pale ones were in that hill before anything came up it. They were there when I
+was young. They are not part of this.*
+
+A torn-eared wolf said the same thing on a road in the autumn, in different words.
+Neither of them has ever met the other.
+
+Alinar scratched nine characters into the frozen verge with a stick. Horrun
+crouched — the first time he'd lowered himself — and looked at them a long while.
+*No. I have never seen marks. We do not make marks.*
+
+And then, unprompted:
+
+*We do not go to the breathing holes. We have always not gone. There is no reason
+that I know. It is simply a thing we do not do.*
+
+Eleven holes on that mountainside. Bare warm ground and living moss in the third
+week of winter, the most attractive patch of ground for miles, and not one track on
+any of them all winter. Everybody assumed the mountain was empty. The one thing
+still living up there won't go near them and cannot say why.
+
+Asked who had pushed his people back up the hill in the generations before, he
+didn't know. *Nobody told me. I was not born. The ones who were there are dead.*
+What he has instead is three things handed down with no reason attached to any of
+them. Don't go to the breathing holes. *The low country answers* — he has no idea
+what that means. And don't go in under the trees where the paths are above you,
+which is a forest he has walked beside nine times and has never once been inside.
+
+So Sharii told him it was the Wood Elves.
+
+*Then it was you.* And then, with nothing in it at all: *I do not know what to do
+with that. The ones it was done to are dead. We do not speak of them. I have
+nothing to be angry with.* And: *You will have that for two hundred years. I have
+it for as long as this conversation.*
+
+He did take issue with one word. *It was not ignorance. We came down because we
+were hungry. You stopped us because we were in your country. Both of those are
+plain. There is nothing to misunderstand.*
+
+---
+
+*There is no need to steal grain to earn the right to come down and hunt,* Sharii
+said. *Nobody should starve. We can make that happen.*
+
+For about two seconds Horrun did not manage his face at all. Then he got practical,
+because that is the whole of what he is. How many of us. When. Where do we hunt, so
+we are not where you are.
+
+And then: *And who are you, that this is yours to give?*
+
+He never got an answer to that one. And then he supplied the other half of the
+problem himself, with no idea that it was one. *I can say it for me. I can maybe say
+it for the six. I cannot say it for my chief and I cannot say it for anybody over
+the next hill. Nobody can. That is not how we are.*
+
+Sharii came back with *I'll take it to our leaders and see what can be done,* and
+Horrun looked at him and said, without any reproach whatsoever, *That is a smaller
+thing than you said before.* He did not hold it against him. He filed it.
+
+The numbers, offered as a modest request: thirty-two mouths in his holding, nine of
+them small. Eight hunters. Every third day. Four or five deer at a time. Out of a
+forest tended for twenty-four centuries by people who do not take what they don't
+need. And his is one holding.
+
+---
+
+He picked the net up and settled nine sacks across his shoulder, and said one more
+thing.
+
+*My name is still Horrun. Of the Wet Stones. Say it where it is written down.*
+
+Sharii, who had understood every word all afternoon, got that it mattered to him.
+Ignis, who had not understood a syllable and had spent an hour watching a face,
+got the rest of it: that his people have fifty years and no writing and do not
+speak of the ones who go down the hill — and that he is one of the ones who went
+down the hill, nine trips in, carrying food past his own mouth for somebody who
+promised a forest that hasn't come, and that somewhere in him that filing has
+already been done. He wasn't asking a favour. He was asking three enemies to be the
+only place in the world where he still exists after he stops.
+
+And he hadn't asked until after she fed him, because until then it hadn't occurred
+to him that there was anybody who would.
+
+*Don't worry, friend,* Alinar said. *You will be remembered.*
+
+*Then it is a thing that is done.* And that was the last he said about it.
+
+---
+
+On being followed, he gave neither a yes nor a no. *I cannot be seen with you. If
+they see you beside me, I am the one who brought you, and I am the one it is taken
+out of. But I cannot stop three people walking on a road. Walk behind me. Far
+behind. And if they take me for it, that is mine and not yours.*
+
+Then, unasked, the best thing he said all day. *Four came up. Four, every time.*
+And: *Six, the last two.*
+
+Two days east the ground opens into a long deep cut with one way down into it and a
+flat stone at the lip. He puts the net on the stone and they come up for it when the
+light has gone and take it down. He has never gone in. He has never been asked to.
+The ground above it on the north side is open and bare for a good way back, and they
+see better in the dark than he does.
+
+Then he walked east, and three people and a wolf watched him go, and started
+walking after him.
+
+*Next: two days behind a Stone Giant, a cut in the ground, a flat stone at the lip,
+and dusk.*

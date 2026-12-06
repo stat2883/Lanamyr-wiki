@@ -11,9 +11,10 @@
 > *(Requested at the close of session 7. Applies to every session start unless
 > they say otherwise.)*
 
-**Last updated:** **session 11 planning conversation** — format and gameplay
-adjustments only. **No play occurred.** Session 10 remains the last played
-session and the resume point below is unchanged.
+**Last updated:** **end of session 11 — *The Wet Stones*.** Days 147–152,
+24 February to 1 March 388 AW. **Five in-world days.** The party marched east with
+a blank line at the top of the order, and on the sixth day somebody in Faelyn
+spoke to a Stone Giant for the first time.
 
 > ## ⚠ NEW RULES ADOPTED IN THE SESSION-11 PLANNING TALK — ALL LIVE FROM FIRST PLAY
 >
@@ -45,11 +46,14 @@ session and the resume point below is unchanged.
 > **Player names, this conversation:** Lee (Alinar, and Lanamyr's author), James
 > (Sharii), Jamie (Ignis — new to D&D, has never been in a fight).
 
-**No combat. No attack roll. No damage. No deaths. Ten sessions, nine without an
-attack roll.** One die was rolled all session. The session resolved the oldest
-question in the campaign by instrument, handed off every outstanding obligation
-in Caldalus, bought a dated posting to the eastern front, and stopped in a gate
-yard with one line of an order still blank.
+**No combat. No attack roll. No damage. No deaths. ELEVEN sessions, TEN without
+an attack roll** — and this one had a CR 7 enemy at four hundred yards with
+surprise in hand, and the party talked to it instead.
+
+**Session 11 in one line:** the order went east blank, the encounter tables ran for
+the first time, Ignis saved a stranger's life with a spell she had prepared that
+morning, and **Horrun of the Wet Stones** handed over the eastern end of the war's
+logistics in exchange for being remembered.
 
 ---
 
@@ -58,6 +62,23 @@ yard with one line of an order still blank.
 **Raised at the close of session 10. ⚠ SETTLED PROVISIONALLY IN SESSION 11: no
 compression. Leave the pace standing, pass downtime narratively, re-evaluate
 after a few sessions.**
+
+> ### ⚠ CHECKED AFTER THE FIRST PLAYED SESSION UNDER THE NEW RULES — AND RE-AFFIRMED
+>
+> **The felt pace improved. The calendar went backwards.** All three players said
+> it moved better. **Session 11 covered five in-world days**; sessions 1–10
+> averaged roughly **sixteen**. At five a session, 392 AW is ~290 sessions out; at
+> sixteen, ~90. **Reported to Lee out loud at the debrief, as this file requires.**
+>
+> **His ruling: change nothing.** *"For one session, I am not worried about the
+> number of days it covered. There will be variation in that and some of that is
+> under our own control with how we choose to interact with each encounter. Let's
+> not change anything related to the timeline for now. Let's see how the next
+> couple of sessions play out."*
+>
+> **So: pace stands, tables stay, no compression, re-check in a couple of
+> sessions.** Keep reporting both numbers at every debrief. Do not start skipping
+> months.
 
 **What Lee actually concluded:** the complaint was never really the calendar — it
 was **reply length.** A routine response was running ~565 words, which is four
@@ -118,19 +139,33 @@ at session 30. Mya's arc is what is at stake and it is year-anchored.
 
 ---
 
-## ⚠ FIRST THING FOR SESSION 11 — THE LEVEL-UP
+## ⚠ LEVEL 6 — APPLIED IN SESSION 11
 
-**LEVEL 6 WAS AWARDED** at the last long rest before the gate (day 147). **The
-advancement itself was deferred to session 11 at user request and has NOT been
-applied to the sheets.** Do this before play.
+Done before play, per the standing note. Full detail in
+`sessions/011-the-wet-stones.md`.
 
-- **Sharii & Alinar (Ranger 6):** a **second Favored Enemy** and a **second
-  Natural Explorer terrain** — both are real player choices, walk them through it
-  — plus HP (fixed average, 6 + Con mod). No new spells or slots at 6.
-- **Ignis (Druid 6, Circle of the Moon):** **Primal Strike** (beast-form attacks
-  count as magical), **Wild Shape CR 2** (go over the list before she needs it),
-  **Wild Shape duration 3 hours**, plus HP. No new slot level at 6.
-- **Knight** gains HP with Sharii's level (4 × ranger level = **24**).
+- **Sharii (Ranger 6):** **⚠ FAVORED ENEMY RETCONNED, user ruling — Dragons is
+  struck.** He now holds **Giants + Monstrosities**, matching Alinar. **Draconic is
+  lost.** The dragon *affinity* survives as fiction with no mechanical peg
+  (**option (b)**), so do not treat it as deleted and do not build on it.
+  **Natural Explorer: Forest + UNDERDARK** *(allowed outside the PHB list by DM
+  offer)*. HP **52**.
+- **Alinar (Ranger 6):** Favored Enemy **Monstrosities + Giants**. Natural Explorer
+  **Forest + Mountain**. HP **52**.
+- **⚠ BOTH BROTHERS NOW SPEAK THE STONE GIANT TONGUE** — unnamed in the bible,
+  deliberately not named at the table, logged in `reference/lore-deltas.md`. It
+  paid out on day six.
+- **Ignis (Druid 6):** **Primal Strike**, **Wild Shape CR 2**, **duration 3 hours**,
+  HP **46**. **⚠ Two file errors corrected: prepared is 9, not 8, and slots are
+  4/3/3** — she gained a third 3rd-level slot. **Spell list fully rebuilt by the
+  player.** Combat form chosen: **sabre-toothed tiger**.
+- **Knight:** HP **24**.
+
+**⚠ MILITIA PAY — SETTLED, AND RETCONNED AS DRAWN BEFORE THE GATE.** The militia
+pays badly; board, kit and rations are found, the cash is nominal, in arrears and
+payable in Caldalus only. **Sharii and Alinar 8 gp each (enlisted). Ignis 5 gp
+(disbursement — she is attached, not on the roll).** Campaign-side only; see
+`reference/lore-deltas.md`.
 
 ---
 
@@ -173,8 +208,14 @@ ledger goes out in the **first working week of April, 388 AW**.
 | **116** | **24 Jan 388** | Maevis: **seven samples, seven hands, no drift.** Vaeroth meets Caul. Mya at the butt range. |
 | 121 | 29 Jan 388 | Thale home. Ashwell handed off in a mouth. |
 | **141** | **18 Feb 388** | **The palace answers. The east is granted.** Mya stays. |
-| **147** | **24 Feb 388** | **The gate yard. Marched east.** ⚠ *We stopped here.* |
-| 159 | 8 Mar | *(scheduled)* Arrive Mirrow Ford. The four are released. |
+| **147** | **24 Feb 388** | **The gate yard. The order goes east BLANK.** Mya: *twenty-eighth of March.* |
+| 147 | 24 Feb | Four hours out — **Dorrin Vask's Dark Dwarf trade party.** *Mind the fifth day.* |
+| **148** | **25 Feb** | **Night. The handcart. Hulda and Ansel. *Lesser Restoration.* The emptying.** |
+| 149 | 26 Feb | **Hanwell.** Orren Lisk, the board, four letters to the wrong office. **Alinar signs.** |
+| 150–151 | 27–28 Feb | The country empties. Vask was right about the fifth day. |
+| **152** | **1 Mar 388** | **⚠ HORRUN, OF THE WET STONES. *We stopped here.*** |
+| ~154 | ~3 Mar | *(expected)* **The cut.** Horrun's handover. Four to six of them, at dusk. |
+| ~159–160 | ~8–9 Mar | *(scheduled, ~1 day slipped)* Arrive Mirrow Ford. The four are released. |
 | 167 | 16 Mar | *(scheduled)* Depart the line. |
 | 179 | **28 Mar 388** | *(ordered)* **Back in Caldalus. Hard date, Vaeroth's own hand.** |
 | — | **1st week Apr, 388 AW** | **⚠ CAUL'S LEDGER GOES ON THE SHELF.** |
@@ -183,53 +224,57 @@ ledger goes out in the **first working week of April, 388 AW**.
 
 ---
 
-## ⚠ WE STOPPED MID-SCENE. RESUME EXACTLY HERE.
+## ⚠ WE STOPPED HERE. RESUME EXACTLY HERE.
 
-**388 AW, before dawn on the twenty-fourth of February. Caldalus, the gate yard.
-Grey, dry, bitter.**
+**388 AW, late afternoon on the first of March. Open country six days east of
+Caldalus, past the last smallholding, on an empty graded road.**
 
-**Present:** Alinar, Ignis, Sharii, Knight. Vaeroth, Ordow, Thale, Maevis, Wick.
-**Mya is standing nine feet away at the closest, exactly where she stood in
-November when four other people went east.**
+**Present:** Alinar, Ignis, Sharii, Knight. **Nobody else — no sergeant, no scout,
+no engineer, no princess.** First time all campaign.
 
-Ordow has kitted them. The order is signed, dated, and carries the road, the
-destination and a return date in the captain's own hand.
+**Horrun of the Wet Stones is walking east** with nine grain sacks in a hide net
+and nine goodberries that will lose potency in a day. He has given his name, his
+holding, his route, his numbers and his handover point, and has been promised he
+will be remembered.
 
-**One line is blank.**
+**⚠ THE PARTY'S STATED INTENTION AT THE CLOSE OF THE SESSION:**
 
-> ### ⚠ ***"Everything on this page has a name and a date except the top line, and
-> I have waited five weeks for it. Is there a name at the top of this, or does it
-> go east blank — and if it's blank, does everyone here understand that it's
-> blank on purpose?"***
+> **Follow the giant at a distance, as far as eyesight will allow.**
 
-**Nobody has answered.**
+### What that walks into
 
-### What is actually being asked
-
-Vaeroth **named Alinar** as squad leader for the road on 23 January and will not
-write it until two things happen:
-
-1. **⚠ Ignis says one narrow thing out loud**, the way the *nobody follows you in*
-   clause was spoken rather than initialled — **not** acceptance of his authority,
-   which he hasn't got over her: ***"when it is two seconds and he says a thing,
-   do you do it and argue afterward?"*** If the answer is *it depends*, he will
-   write **that**, word for word, and the top line stays blank.
-2. **He also offered Sharii one free, pre-announced, costless moment** to say
-   something about the oldest fact of his life going into a file. **Sharii did not
-   take it.** The offer is still open and he will not repeat it.
+- **Two days east at his pace.** He walks to full dark and starts at grey light.
+- **The cut:** long, deep, broken steep sides, **one way down that a twelve-foot
+  thing can use**. **The flat stone is at the LIP, not the bottom.** He sets the net
+  on it and walks back empty; they come up and take it down.
+- **⚠ Four came up, every time — SIX the last two.** His own count over nine trips.
+- **They do not come until the light is gone**, and they **see better in the dark
+  than the party or Horrun do.**
+- **⚠ The ground above the cut on the NORTH side is open and bare for a good way
+  back.** No cover.
+- **Cost as stated to the players: about a day** against the 28 March date. The
+  schedule is not the problem.
+- **⚠ Zone C begins at the front.** They are still on Zone B: **35% day / 25%
+  night**, checks per travel day and per night.
 
 ---
 
 ## Current State
 
-- **In-world date:** **388 AW** — **24 February**, before dawn. Late winter.
-- **Party location:** **Caldalus, the gate yard**, about to march east.
-- **Party level:** **6 — AWARDED, NOT YET APPLIED.** See the top of this file.
-- **HP (at level 5, pre-advancement):** Sharii 44 · Alinar 44 · Ignis 38 ·
-  Knight 20.
-- **Resources: all three FULL.** No slots spent, no Wild Shape spent, Hellish
-  Rebuke and *Darkness* unspent.
-- **Gold:** Sharii 0 · Alinar 0 · Ignis 5.
+- **In-world date:** **388 AW** — **1 March**, late afternoon. Late winter.
+- **Party location:** **open country six days east of Caldalus** on the
+  Wanderer's Road. **Day 6 of 12.**
+- **Party level:** **6 — APPLIED.**
+- **HP (full, nothing has hit anybody):** Sharii **52** · Alinar **52** ·
+  Ignis **46** · Knight **24**.
+- **Resources:** both brothers **untouched** since the gate — 4 × 1st each.
+  **Ignis: 1st 3/4 · 2nd 2/3 · 3rd 3/3** *(spent Pass Without Trace and Goodberry
+  today)*. **Both Wild Shapes unspent.** *Hellish Rebuke* and *Darkness* unspent.
+- **Gold:** Sharii **8** · Alinar **8** · Ignis **14**. *(Back pay drawn at the
+  gate; Ignis bought a hatchet and whetstone for 1 and was paid 5 by Vask.)*
+- **⚠ WATCH ORDER, STANDING:** **Alinar, then Ignis, then Sharii into the
+  morning.** Ignis has the middle third of every night and the lowest passive
+  Perception in the party by four points.
 - **Destination:** **the forward camp at Mirrow Ford**, twelve days east along
   the **Wanderer's Road**. Report to **Captain Ferrow**.
 - **Hard return date:** **in Caldalus not later than 28 March 388 AW**, in Vaeroth's own
@@ -239,11 +284,11 @@ write it until two things happen:
 
 ## Party
 
-| PC | Race / Class | L | Key numbers *(pre-advancement)* |
+| PC | Race / Class | L | Key numbers *(level 6, applied)* |
 |---|---|---|---|
-| **Sharii** | Wood Elf (m) Ranger — Beast Master | **6** | AC 14 · HP 44 · Extra Attack · longbow **+7**, 1d8+2 · DC **15**, atk +7 · 4×1st · Perception/Insight/Survival/Animal Handling **+7** · passive **17** |
-| **Alinar** | Wood Elf (m) Ranger — Hunter | **6** | AC 16 · HP 44 · **3 attacks/turn** · shortswords **+8**, 1d6+5 · longbow **+8** · Colossus Slayer 1d8 · DC **14** · 4×1st · Stealth **+8** · DEX 20 capped |
-| **Ignis** | Tiefling (f) Druid — Circle of the Moon | **6** | AC 15 · HP 38 · DC **14**, atk +6 · 4×1st / 3×2nd / 2×3rd · 8 prepared · *Thorn Whip* **2d6** · **Infernal Legacy DC 14** · ***Darkness* 1/long rest** · **2 Wild Shapes** · passive **13** |
+| **Sharii** | Wood Elf (m) Ranger — Beast Master | **6** | AC 14 · HP **52** · Extra Attack · longbow **+7**, 1d8+2 · DC **15**, atk +7 · 4×1st · Perception/Insight/Survival/Animal Handling **+7** · passive **17** · **FE Giants + Monstrosities** · **NE Forest + Underdark** |
+| **Alinar** | Wood Elf (m) Ranger — Hunter | **6** | AC 16 · HP **52** · **3 attacks/turn** · shortswords **+8**, 1d6+5 · longbow **+8** · Colossus Slayer 1d8 · DC **14** · 4×1st · Stealth **+8** · DEX 20 capped · **FE Monstrosities + Giants** · **NE Forest + Mountain** |
+| **Ignis** | Tiefling (f) Druid — Circle of the Moon | **6** | AC 15 · HP **46** · DC **14**, atk +6 · **4×1st / 3×2nd / 3×3rd** · **9 prepared** · *Thorn Whip* **2d6** · **Primal Strike** · **Wild Shape CR 2, 3 hrs** · **Infernal Legacy DC 14** · ***Darkness* 1/long rest** · passive **13** |
 
 **Sharii and Alinar are twin brothers**, both 45. Ignis has been with them
 **roughly nineteen weeks.**
@@ -252,27 +297,38 @@ write it until two things happen:
 Beast Bond
 **Spells known — Alinar (4):** Hunter's Mark · Fog Cloud · Ensnaring Strike ·
 Cure Wounds
-**Ignis prepared (8) — ⚠ CONFIRM AT THE NEXT LONG REST:** *1st:* Healing Word ·
-Detect Magic · Cure Wounds · Create or Destroy Water — *2nd:* Pass Without Trace ·
-Locate Object — *3rd:* Dispel Magic · **one open slot** *(her sheet says Plant
-Growth, this file previously said Protection from Energy — ask the player and
-settle it)*.
+**⚠ Ignis prepared (9) — REBUILT BY THE PLAYER, SESSION 11. SETTLED.**
+*1st:* **Cure Wounds · Goodberry · Healing Word** — *2nd:* **Pass Without Trace ·
+Flaming Sphere · Lesser Restoration** — *3rd:* **Call Lightning · Conjure Animals ·
+Dispel Magic.**
+*Dropped: Create or Destroy Water (the dry-ground and fog trick), Detect Magic,
+Locate Object. Rebuildable at any long rest.*
 
-**Knight (companion):** AC 14 · HP 20 *(→ 24 at level 6)* · bite **+5**, 1d4+3,
-prone DC 12 · Perception +4, Stealth +5 · Pack Tactics · shares Sharii's
-initiative. **⚠ TRAVELS EAST WITH SHARII.**
+**Knight (companion):** AC 14 · HP **24** · bite **+5**, 1d4+3, prone DC 12 ·
+Perception +4, Stealth +5 · Pack Tactics · shares Sharii's initiative.
+**⚠ He will still drop to two connected hits from anything large.**
 
 **⚠ Standing cautions**
 - **WILD SHAPE IS TWO HOURS AT 5TH, THREE AT 6TH.** Half druid level in hours.
   **Expiry does not force a revert** — the second use may be spent at the mark to
   continue seamlessly — **but it cannot be spent early.**
 - **⚠ A TINY SPIDER HAS 1 HP.** Any damage at all forces a revert.
-- **⚠ IGNIS HAS NO AREA CONTROL AND NO OFFENSIVE SPELL** above *Thorn Whip*
-  (2d6), one *Hellish Rebuke* and one *Darkness*. **Nine sessions without an
-  attack roll have made this free. THEY ARE WALKING ONTO AN ACTIVE FRONT.**
-- ***Goodberry* is NOT prepared.** ***Speak with Animals* is NOT prepared** —
-  **Sharii is the sole route to Knight in both directions** and every word costs
-  him a slot.
+- **⚠ THIS CAUTION IS DEAD — IGNIS NOW HAS OFFENCE.** *Flaming Sphere* (2d6,
+  moveable), *Call Lightning* (3d10, and **4d10 outdoors in a storm**, which
+  *Druidcraft* lets her predict a day ahead), *Conjure Animals* (8/4/2/1 bodies —
+  **the DM runs them**), plus *Thorn Whip*, one *Hellish Rebuke* and one
+  *Darkness*. **The `encounter-tables.md` §8 note calling her the constraint is
+  obsolete.**
+- **⚠ *CALL LIGHTNING* FAILS IN ANY SPACE THAT CANNOT HOLD THE CLOUD** — i.e.
+  nearly everywhere under the Tempest Peaks. **And *DARKNESS* IS A TRAP AGAINST
+  GIANTS**, who have darkvision 60; it blinds the elves too.
+- **⚠ SHE CANNOT CAST IN BEAST FORM.** Tiger or spells. The only exception is
+  Combat Wild Shape healing as a bonus action.
+- **⚠ CONCENTRATION:** Pass Without Trace, Flaming Sphere, Call Lightning, Conjure
+  Animals and Guidance all want it and she holds one.
+- ***Goodberry* IS now prepared.** ***Speak with Animals* is still NOT** —
+  **Sharii remains the sole route to Knight in both directions** and every word
+  costs him a slot.
 - **A Tiefling cannot pass 14 inches without pain or 10 inches at all.**
 - **Knight cannot leave Sharii.**
 
@@ -517,6 +573,7 @@ biographical fact. Do not reopen any of this.
 | **Half a hazel tally**, 41 notches | Ignis | Split lengthwise — a matching half exists somewhere. *Maevis flagged the 41 as coincidence in writing, pre-emptively.* |
 | **The river stone** | Ignis | **Two of three showings produced a breath out of rhythm.** An ordinary foreign rock. |
 | **A sprig of mistletoe** | Ignis | Druidic focus. |
+| **A hatchet and a whetstone** | Ignis | Bought from Dorrin Vask, 24 Feb, 1 gp. **The handaxe is not a druid weapon — ruled a tool.** |
 | **A steel mirror** | Ignis | 5 gp. |
 
 ---
@@ -542,27 +599,65 @@ seen a second kind of them."***
 
 ## Active Threads
 
-### In the gate yard, right now
-1. **⚠ THE TOP LINE OF THE ORDER IS BLANK.** Ignis's one narrow answer; Sharii's
-   declined free moment.
-2. **⚠ KNIGHT TRAVELS EAST**, which ends the procedure he asked for in January
-   without anybody deciding to end it. **The board stays with Ordow. From today the
-   only person present at the readings is the one the wolf asked for — and he has
-   still told nobody.**
+### On the road, right now
+1. **⚠ THE TOP LINE WENT EAST BLANK — AND THE RECORD SAYS SO.** Nobody offered a
+   name. Vaeroth wrote it into the foot of the page in his own hand, dated and
+   signed: *blank at the election of the party and not by omission.* **Alinar
+   carries the paper and not the name.** **Sharii's free moment is closed and will
+   not be reoffered.**
+2. **⚠ THEY ARE FOLLOWING A SUPPLY LINE TO A DARK ELF HANDOVER.** Two days east, a
+   cut, a flat stone at the lip, dusk, four to six of them, open bare ground on the
+   north side, no squad, and a hard date.
+3. **⚠ HORRUN, OF THE WET STONES.** An open channel with a Stone Giant holding,
+   which no Wood Elf has ever had. He asked to be remembered and was promised it.
+   **User ruling at the s11 debrief: the thread stays OPEN with no commitment —
+   build around it, do not build on it.** Full file `npcs/horrun.md`.
+4. **⚠ SHARII'S UNANSWERABLE OFFER.** He promised hunting rights in the bowl that
+   he cannot grant — *"we can make that happen"* — **did not say it first**, was
+   asked *who are you that this is yours to give*, **never answered**, and then
+   reduced it to *I'll take it to our leaders.* Horrun: *"That is a smaller thing
+   than you said before."* **Alinar was standing there with the page in his coat
+   and has said nothing about it.**
+5. **⚠ SHARII LIED.** First time in eleven sessions. He told Horrun a Stone Giant
+   taught the brothers the language. Deception 22; it held. **Horrun cannot check
+   and said so.**
+6. **⚠ KNIGHT: six feet, twice a day, unchanged across five days of ordinary
+   road.** The procedure he asked for in January now has **no quartermaster in
+   it**, and Sharii has not raised that with anybody — or told Alinar about the
+   wolf's testimony, the six feet, or Knight's request.
 
-### The east
-3. **TWELVE DAYS ON THE WANDERER'S ROAD** to Mirrow Ford. **Captain Ferrow** — his
-   company pulled back into the trees in November while four Stone Giants stood in
-   a field and guarded a cart.
-4. **⚠ KHARIS, TAM, NEVA AND OHREN ARE RELEASED ON THE PARTY'S ARRIVAL.** *"You
-   will pass them on that road coming the other way, or you will miss them by a
-   day. Fourth time this winter."* **CANON WATCH: Kharis must be back under Mya's
-   command before 388/389.** See `npcs/kharis-ailwin.md`.
-5. **⚠ IGNIS HAS NO OFFENSIVE CAPABILITY AND THEY ARE WALKING ONTO A FRONT.** Nine
-   sessions without an attack roll. **It will stop being free without warning.**
-6. **THE TWENTY-FOUR HUNDRED** — a population being fed at half measure, thirty
-   days, eighth road, *they are not told.* **They are walking toward the end of
-   the road it came up.**
+### ⚠ THE EMPTYING — the war's logistics, now visible from both ends
+7. **HOLDINGS EAST OF HANWELL ARE BEING STRIPPED OF STORES AND NOTHING ELSE.**
+   Grain, salt, oil, crock cellars. **Nothing burned. No livestock. Nobody chased.**
+   People who got in the way were put down **and stepped over.** **Two sizes,
+   nearly silent.** Three steps closer since the autumn *(Hulda, Lisk)*.
+8. **⚠ THE GIANTS ARE THE HAULAGE AND EAT NONE OF IT.** Derived by Sharii off one
+   question at a change of watch — *"blade or crush?"* — **and confirmed by Horrun
+   the next day.** Six haulers from one holding; others on the road who are not
+   his; ninth trip; *"none of it is ours."*
+9. **⚠ THE RECIPIENTS: "thin ones, grey, they do not come out in the day."** Dark
+   Elves. **Four came up every time — SIX the last two.** Horrun has never gone in
+   and has never been asked to.
+10. **THE TWENTY-FOUR HUNDRED** — half measure, thirty days, eighth road, *they are
+    not told.* **This is the same thread from the other end, and Vaeroth's October
+    letter asking how many mouths has still never been answered.** Nobody has yet
+    asked a Giant what *eighth road* means.
+11. **⚠ HANWELL.** 190 residents, ~240 bodies, a man at a junction who cannot hold
+    the count, **and four letters about armed robbery filed with the assessment
+    office because it is the only crown office that village has ever had a letter
+    from.** **Alinar signed Lisk's board in full with his rank and owes him an
+    answer by 28 March.**
+12. **ANSEL AND HULDA** are in a byre in Hanwell with Edda Sorrel opening the leg
+    properly. **Ignis gave Hulda her name.**
+
+### The east, ahead
+13. **MIRROW FORD, ~8–9 MARCH** *(about a day slipped)*. **Captain Ferrow** — his
+    company pulled back into the trees in November while four Stone Giants stood in
+    a field and guarded a cart.
+14. **⚠ KHARIS, TAM, NEVA AND OHREN ARE RELEASED ON THE PARTY'S ARRIVAL.** *"You
+    will pass them on that road coming the other way, or you will miss them by a
+    day. Fourth time this winter."* **CANON WATCH: Kharis must be back under Mya's
+    command before 388/389.** See `npcs/kharis-ailwin.md`.
 
 ### Caldalus, while they are away
 7. **⚠ CAUL'S LEDGER GOES ON THE SHELF, FIRST WEEK OF APRIL 388 AW**, with four
@@ -623,7 +718,12 @@ seen a second kind of them."***
 
 | NPC | Status | Notes |
 |---|---|---|
-| **Mya Li** | Alive, 40, **Caldalus** | **Stayed, on her own reason, and named the cost herself.** Found the carrier/signature distinction and the missing date on the relief. **Said nothing about the four coming home. Nine weeks.** See `npcs/mya-li.md`. |
+| **Mya Li** | Alive, 40, **Caldalus** | **Stayed, on her own reason, and named the cost herself.** Found the carrier/signature distinction and the missing date on the relief. **⚠ s11: SHE SPOKE.** In November she stood in that yard and said nothing while four people went east; this time, nine feet away, she said one thing once and did not follow them to the gate to repeat it — ***"Twenty-eighth of March. I'll be in this yard."*** **Still nothing about the four coming home. Ten weeks. Do not resolve it for her.** See `npcs/mya-li.md`. |
+| **⚠ Horrun, of the Wet Stones** | Alive, **walking east**, 2 days ahead of the party | **Stone Giant porter. The first one anybody in Faelyn has ever spoken to.** Gave his name, holding, route, numbers and handover point; was fed; asked to be remembered and was promised it. **NAMED NPC — NOT TUNABLE.** Full file `npcs/horrun.md`; statblock in `npcs/combat-blocks.md`. |
+| **Dorrin Vask** | Alive, **westbound for Caldalus then the Slopes** | Dark Dwarf trader. Gave his name first, refused to let a sale and a payment share a breath, **paid 5 gp for Alinar's intelligence because not paying would be theft.** *"Mind the fifth day."* He was right. |
+| **Hulda / Ansel** | Alive, **Hanwell**, in a byre | Their holding emptied 16/17 Feb. Ansel keeps the leg and it will be a bad leg. **She paid for help in information and would not be thanked.** |
+| **Orren Lisk** | Alive, **Hanwell junction** | Not an official of anything. A board, a bad count, and four unanswered letters. **Holds Alinar's name and rank in his own handwriting, with the date.** |
+| **Edda Sorrel** | Alive, **Hanwell** | Wounds and bones. Competent, four days behind. |
 | **Kharis Ailwin** | Alive, 40, **EAST — released on the party's arrival** | **Dies 392 AW.** ⚠ CANON WATCH. |
 | **Capt. Ilyen Vaeroth** | Alive, Caldalus | Four questions and then a fifth he never asks. No action on a knowing breach. **Wrote the *say it first* doctrine.** Said yes to the east before any difficulty. **Met Caul as himself and gave him a keepable promise.** Holds the 381 and ten weeks. |
 | **Sgt. Serwyn Thale** | Alive, **Caldalus** *(rota expired)* | Took Ashwell from each PC separately on three afternoons and compared his own versions. **Reyl holds the paper, Thale holds the man.** |
@@ -645,35 +745,52 @@ seen a second kind of them."***
 
 ## Open Decisions
 
-- **⚠ OPEN — THE TOP LINE OF THE ORDER.** Ignis's answer, Sharii's declined moment.
-- **⚠ OPEN — level 6 advancement**, including two Ranger choices each and Ignis's
-  CR 2 list.
-- **OPEN — Ignis's eighth prepared spell.** Sheet and status file disagree. Ask.
-- **OPEN — what *don't try to read it* means.** Nobody has asked him in five weeks.
+- **⚠ OPEN — DO THEY REACH THE CUT, AND WHAT DO THEY DO WHEN THEY GET THERE.**
+  Watch from the bare north side, cross the cut, wait for dusk, or let it alone.
+- **⚠ OPEN — WHETHER ANYBODY CARRIES THE HUNTING PROPOSAL TO FAELYN.** Thirty-two
+  mouths, eight hunters, every third day, four or five deer. Out of a forest the
+  Wood Elves hold a mandate fragment for. **And no Giant can bind another Giant —
+  which is exactly why the Ice Dwarves' peace failed in 221 of the 2nd Epoch.**
+- **⚠ OPEN — WHETHER SHARII TELLS ANYBODY ANYTHING.** The wolf's testimony, the six
+  feet, Knight's request, the readings with nobody in them, **and now a lie and an
+  offer he cannot honour.** Mya put the standard in front of him once.
+- **⚠ OPEN — WHETHER ALINAR SAYS ANYTHING ABOUT THE OFFER.** He is the man the
+  *say it first* doctrine was derived from, and he was standing right there.
+- **OPEN — what *eighth road* means**, and the fact that the party has now met
+  somebody who walks those roads for a living and did not ask.
+- **OPEN — what *don't try to read it* means.** Nobody has asked Caul in ten weeks.
 - **OPEN — who carries the writ to the king**, and who goes and finds out.
 - **OPEN — the second man**, and the wax-and-sealing question.
 - **OPEN — the nine hands**, especially the eleven inked ones.
 - **OPEN — the doorway**, and the fact that it emptied the morning a captain used
   his own name.
-- **OPEN — whether Sharii tells anybody anything.** The wolf's testimony, the six
-  feet, Knight's request, and now a readings procedure with nobody in it but him.
-  **Mya has put the standard in front of him, once.**
 - **OPEN — the second and third rings**, and the centre.
 - **OPEN — the tablet decision**, in Vaeroth's hand, dated March.
-- **OPEN — whether Ignis stays.**
+- **OPEN — whether Ignis stays.** Told in October she may leave. **Twenty weeks.
+  Nobody has raised it. She is six days east of Caldalus.**
+- **OPEN — *Telepathic*, still unused** — including through an hour-long
+  conversation in a language she does not have, which is what the feat is for.
 
 ---
 
-## Session 11 opens
+## Session 12 opens
 
-**Before dawn on the twenty-fourth of February, 388 AW. The gate yard, Caldalus.**
+**Late afternoon on the first of March, 388 AW. Six days east of Caldalus, on a
+good graded road with nothing on it.**
 
-Three people, a wolf, a crate's worth of originals gone to two strongboxes, and
-an old man somewhere in the city with a page in a flat case. Twelve days of road
-east, nine days of war at the end of it, a hard date home in a captain's own
-hand, and four people coming the other way.
+Three people, a wolf, and a twelve-foot Stone Giant walking away east with nine
+sacks on his shoulder and nine berries that will not last him the journey home.
+
+Behind them: a village holding fifty more people than it has room for, a man with a
+board and four letters nobody answered, and a kingdom that still thinks it is
+being raided.
+
+Ahead of them: two days of walking, a cut in the ground, a flat stone at the lip,
+and six of something that does not come up until the light has gone.
 
 And an order with everything on it except a name at the top.
+
+---
 
 ### Age Note (bible inconsistency, unchanged)
 `Lanamyr_02_Overview_Cosmology.txt` lists Wood Elf childhood as 0–42 and young

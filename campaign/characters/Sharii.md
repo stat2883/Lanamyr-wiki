@@ -4,7 +4,7 @@
 **Race:** Wood Elf (male) · **Class:** Ranger · **Background:** Outlander
 **Age:** 45 (born 342 AW) — young adult by Wood Elf standards (42–62)
 **Twin brother of Alinar** — Sharii is the elder by a few minutes
-**Level:** 5
+**Level:** 6
 **Combat focus:** Ranged (longbow) · Beast Master (companion: Knight)
 
 ---
@@ -32,8 +32,8 @@ knowingly non-optimal.*
 - **Armor Class:** 14 (studded leather 12 + Dex 2) — *scale mail traded away, session 2*
 - **Initiative:** +2
 - **Speed:** 35 ft (Fleet of Foot)
-- **Hit Dice:** 5d10
-- **Hit Points:** **44**
+- **Hit Dice:** 6d10
+- **Hit Points:** **52**
 - **Passive Perception:** **17**
 
 ### Saving Throws
@@ -80,19 +80,19 @@ knowingly non-optimal.*
 
 ## Class Features — Level 1
 
-### Favored Enemy: Dragons
-Advantage on Survival checks to track dragons and on Intelligence checks to
-recall information about them. Learns **Draconic**.
+### Favored Enemy: Monstrosities
+**⚠ RETCONNED AT 6TH, session 11 — this slot used to be DRAGONS.** Advantage on
+Survival checks to track monstrosities and on Intelligence checks to recall
+information about them. No language gained. This is the Creatures of Olum pick,
+identical to Alinar's. See Level 6 below, and the Character section for what
+survived the retcon.
 
-**In-fiction note:** Sharii cannot explain this affinity. It is not ancestral —
-Wood Elves are Drasu-descended and dragons are Draak-descended, so no
-hereditary link exists. Whatever the source, it is stranger than heredity.
-See Character section below.
+**Superseded, kept for the record.** Until session 11 this slot read *Favored
+Enemy: Dragons*, with the note that Sharii could not explain the affinity, that it
+was not ancestral, and that whatever its source it was stranger than heredity.
+**The mechanics are struck; the fiction stands.** See Character section.
 
-*Draconic is used as a table placeholder. The bible confirms dragons have their
-own language but never names it — logged in `reference/lore-deltas.md`.*
-
-### Natural Explorer: Forest
+### Natural Explorer: Forest *(and Underdark at 6th — see Level 6)*
 In forest terrain: difficult terrain doesn't slow the group's travel; cannot
 become lost except by magic; remains alert to danger even while tracking,
 foraging, or navigating; can move stealthily at a normal pace when alone; finds
@@ -165,6 +165,34 @@ weapon.
 
 ---
 
+## Class Features — Level 6
+
+### Second Favored Enemy
+**Giants** *(added at 6th)*. Advantage on Survival checks to track giants and on
+Intelligence checks to recall information about them. **Language gained: the
+Stone Giant tongue** — the bible confirms Stone Giants have a native language and
+**never names it**; logged in `../reference/lore-deltas.md`.
+
+**⚠ FAVORED ENEMY RETCONNED AT 6TH, user ruling, session 11.** **Dragons is
+struck.** His two picks are now **Giants** and **Monstrosities**, matching
+Alinar's exactly. The player's reason: the twins grew up together.
+**Consequence: Draconic is lost.** He no longer speaks the dragon tongue, and the
+open question on Ignis's sheet about whether her Obsidian Dragonborne tongue and
+his were mutually intelligible is **moot and closed.**
+
+### Second Favored Terrain
+**Underdark** *(added at 6th)*. **Not on the PHB list** — allowed by DM offer in
+session 11 on the ground that the campaign's confirmed endpoint is underground.
+The load-bearing clause down there is **cannot become lost except by magic**, in a
+trunk-and-branches road system with four unentered gallery mouths and a stair with
+no bottom. Foraging is worthless below ground.
+
+### Hit points
++8 (fixed average 6 + Con 2). **44 → 52.** Knight rises with him: **20 → 24.**
+*No new spell slots and no new spells known at 6th. Proficiency stays +3.*
+
+---
+
 ## Companion — Knight
 
 Black wolf, found orphaned at the wood's edge in the aftermath of the Ashwell
@@ -174,7 +202,7 @@ immediately after him. On his own, can only Dash, Disengage, Dodge, or Help;
 anything else requires a bonus action command from Sharii (no action
 required once Sharii reaches 7th level).
 
-- **AC** **14** · **HP** **20** (4 × ranger level) · **Speed** 40 ft
+- **AC** **14** · **HP** **24** (4 × ranger level) · **Speed** 40 ft
 - **STR** +1 · **DEX** +2 · **CON** +1 · **INT** −4 · **WIS** +1 · **CHA** −2
 - **Bite:** **+5** to hit, **1d4+3** piercing. Target fails a **DC 12 Strength
   save** or is knocked prone.
@@ -283,7 +311,7 @@ intent.
 - **Armor:** light, medium, shields
 - **Weapons:** simple, martial
 - **Tools:** pan flute
-- **Languages:** Common, Aiwiya (Wood Elf), Ukuri (Dark Elf), Draconic
+- **Languages:** Common, Aiwiya (Wood Elf), Ukuri (Dark Elf), **the Stone Giant tongue** *(unnamed in the bible)*. **Draconic struck at 6th — see Level 6.**
 
 ---
 
@@ -303,7 +331,7 @@ Corrin that she denies, and a hazard disbursement Thale appears to have invented
 
 **He traded AC 15 for AC 13 at session 2** (now **AC 14** after the level-4 Dex
 bump). Stealth is a clean **+2** instead of +1 with disadvantage — he is still not quiet, merely survivable to stand next to.
-With 36 HP and a documented habit of running at large things on purpose, this is
+With 52 HP and a documented habit of running at large things on purpose, this is
 a dangerous bargain. The player made it knowingly and asked that it not be
 softened. **Play it straight.**
 
@@ -332,6 +360,13 @@ pattern, not a break from it.
 energy, toward what a sorcerer does. He has never embraced it. He resisted that
 pull deliberately in order to follow Alinar's path instead, and he still
 struggles against it.
+
+**⚠ THE DRAGON AFFINITY — MECHANICALLY GONE, FICTIONALLY INTACT.** User ruling,
+session 11, option (b): the Favored Enemy slot was retconned away and **the
+strangeness was not.** He has always been odd about dragons; nothing on paper says
+so any more, and he has lost the language. Do not treat it as deleted and do not
+build on it either — it now sits in the same drawer as the other thing about him
+that no sheet explains.
 
 **DM NOTE — OPEN AND DELIBERATELY UNRESOLVED.**
 Whether Sharii is a Magni is **not decided** and is not to be decided by

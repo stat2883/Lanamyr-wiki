@@ -4,9 +4,9 @@
 **Race:** Tiefling (female) · **Class:** Druid · **Background:** Guild Artisan
 **Origin:** the Iron Peaks, southern Edura — a wanderer, long away from home
 **Age:** undecided
-**Level:** 5 — joined at the party's current level per `../house-rules.md`;
+**Level:** 6 — joined at the party's current level per `../house-rules.md`;
 levelled to 4 at the end of session 3 and to **5** at the long rest in Ashwell,
-session 7
+session 7; to **6** at the last long rest before the gate, applied session 11
 **Combat focus:** Wild Shape (Circle of the Moon) · thrown darts · support casting
 
 **Joined session 3.** Answered Caldalus's call for help after the Stone Giant
@@ -40,8 +40,8 @@ Charisma drives her Infernal Legacy save DC.*
 - **Armor Class:** **15** (leather 11 + Dex 2 + shield 2)
 - **Initiative:** +2
 - **Speed:** 30 ft
-- **Hit Dice:** 5d8
-- **Hit Points:** **38**
+- **Hit Dice:** 6d8
+- **Hit Points:** **46**
 - **Passive Perception:** 13 — **the lowest in the party, now by four points**
   *(the twins are at 16 and 17)*
 - **Spell Save DC:** **14** · **Spell Attack:** **+6** (Wisdom)
@@ -199,18 +199,79 @@ Entirely unused so far.*
 
 ---
 
+## Class Features — Level 6
+
+### Primal Strike
+Her **beast-form attacks count as magical** for overcoming resistance and immunity
+to nonmagical damage.
+
+### Circle Forms — CR 2
+Beast forms up to **CR 2**. Still no flying forms until 8th. Swimming allowed.
+**Chosen combat form, session 11: SABRE-TOOTHED TIGER** — AC 12, HP 52, speed 40,
+Stealth +6, Perception +3, keen smell; **Claw +6 (2d6+4)**, **Bite +6 (1d10+4)**,
+one attack on the Attack action; **Pounce** — move 20 ft straight at a target and
+hit with the claw, target makes a **DC 14 Strength save or falls prone**, and if it
+is prone she gets a **bonus-action bite**. *Brown Bear (CR 1, 34 HP, two attacks)
+remains available.*
+
+### Wild Shape duration — 3 hours
+Half druid level in hours. **Expiry still does not force a revert** — the second
+use may be spent at the mark to continue — **and cannot be spent early.**
+
+### Hit points, prepared spells, slots
++8 (fixed average 6 + Con 2). **38 → 46.**
+
+**⚠ TWO ERRORS IN THE FILES, CORRECTED AT THIS LEVEL-UP.**
+- **Prepared spells are 9, not 8.** Wisdom modifier (3) + druid level (6).
+- **Slots are 4 / 3 / 3.** She gains a **third 3rd-level slot**. The campaign notes
+  said *"no new slot level at 6"* — true, and not the same statement.
+
+**⚠ She cannot cast while in beast form.** The sole exception is **Combat Wild
+Shape**: as a bonus action, spend a spell slot to regain **1d8 HP per slot level**.
+Tiger or spells, not both.
+
+---
+
 ## Spells
 
 **Cantrips:** Thorn Whip, Druidcraft, **Guidance** *(+ Thaumaturgy from her
 race)*. **⚠ Cantrips are KNOWN, not prepared** — a session-7 attempt to swap them
 at a long rest was reverted. These three are fixed.
 
-**Prepared (8) — rebuilt freely every long rest:**
-*1st:* Healing Word · **Detect Magic** · **Cure Wounds** · Create or Destroy Water
-*2nd:* Pass Without Trace · Locate Object
-*3rd:* **Dispel Magic** · **Plant Growth**
+**⚠ Prepared (9) — REBUILT BY THE PLAYER AT THE SESSION-11 LEVEL-UP:**
+*1st:* **Cure Wounds** · **Goodberry** · **Healing Word**
+*2nd:* **Pass Without Trace** · **Flaming Sphere** · **Lesser Restoration**
+*3rd:* **Call Lightning** · **Conjure Animals** · **Dispel Magic**
 
-**Slots:** 4 × 1st · 3 × 2nd · **2 × 3rd**
+**Slots:** 4 × 1st · 3 × 2nd · **3 × 3rd**
+
+**⚠ THE "NO OFFENSIVE SPELL" CAUTION IS DEAD.** *Flaming Sphere* (2d6, moveable,
+concentration), *Call Lightning* (3d10, concentration) and *Conjure Animals*
+(8 × CR 1/4, 4 × CR 1/2, 2 × CR 1 or 1 × CR 2 — **the DM runs the summons**) end
+nine sessions of her having nothing above *Thorn Whip*.
+
+**⚠ CONCENTRATION — ONE AT A TIME.** *Pass Without Trace*, *Flaming Sphere*,
+*Call Lightning*, *Conjure Animals* and *Guidance* all want it. No stealth field
+while the sphere burns; no sphere while the beasts are out.
+
+**⚠ *CALL LIGHTNING* NEEDS SKY.** It builds a cloud 100 ft above her and **fails
+outright in any space that cannot hold it** — which rules out nearly everywhere
+under the Tempest Peaks. **4d10 instead of 3d10 outdoors in a storm**, and
+*Druidcraft* predicts the weather 24 hours ahead, so she can know in advance when
+it is the bigger spell.
+
+**⚠ *DARKNESS* IS A TRAP AGAINST GIANTS**, who have darkvision 60 — magical
+darkness blinds hers and the elves' as well.
+
+**Dropped in the session-11 rebuild, and all three matter:** *Create or Destroy
+Water* — the loose-ruled dry-ground-and-fog trick that has quietly served every
+march since session 3. *Detect Magic* — she is the party's only route to it.
+*Locate Object* — the standing plan for the wax tablet, dormant anyway while the
+north is shut. **All rebuildable at any long rest.**
+
+*(Superseded, kept for the record — the level-5 eight: Healing Word, Detect Magic,
+Cure Wounds, Create or Destroy Water, Pass Without Trace, Locate Object, Dispel
+Magic, Plant Growth. Slots 4 / 3 / 2.)*
 
 **⚠ Dropped in the session-7 rebuild, and all four matter:**
 *Speak with Animals* — **every word to Knight now costs Sharii a slot, and she
@@ -321,8 +382,13 @@ switch.
   Weaving stair in Caldalus, 20 Jan, session 9
 - **A steel mirror**, palm-sized, in a leather sleeve — bought 20 Jan, session
   9, to watch a corridor over her own shoulder
-- **5 gp** *(15 at creation; 5 at Phessa Molt's, session 5; 5 on the mirror,
-  session 9)*
+- **14 gp** *(15 at creation; 5 at Phessa Molt's, s5; 5 on the mirror, s9;
+  **+5 militia disbursement drawn at the gate, s11**; **−1 on a hatchet and
+  whetstone, s11**; **+5 paid by Dorrin Vask for Alinar's intelligence, s11**)*
+- **A hatchet and a whetstone** — bought from a Dark Dwarf trader on the eastern
+  road, 24 Feb 388. **⚠ The handaxe is NOT on the druid weapon list**, so she
+  swings it without her proficiency bonus; ruled a **tool** rather than a weapon.
+  The metal taboo covers armour and shields only.
 
 **Objects she is carrying that were given or found, not bought:**
 - **The river stone** — warm from somebody's pocket, worn smooth, set on a

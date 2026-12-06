@@ -87,3 +87,48 @@ Full context and the canon beats any compression must respect: `campaign-status.
 Newest at the bottom. Keep them short: what was raised, by whom, what changed.
 
 *(None yet. First debrief is session 11.)*
+### Session 11 — *The Wet Stones* — 5 December *(first debrief)*
+
+**DM went first.** Four things: replies ran long again in the back half
+(180–250 words against a ~150 budget) and the Horrun conversation was being
+written as a set-piece; the level-up walkthrough ate twenty-five minutes and
+front-loaded detail (the full CR 2 list, the Call Lightning weather synergy)
+that could have waited; **spotlight was uneven and Sharii got the thin end** —
+Lee was in nearly every scene and James had the giant conversation and little
+else across three hours; and the DM disclosed a judgement call — the Zone B
+table came up **98 (Stone Giants)** on the first day of Zone B, the band was
+taken straight per §9, and it was **delivered as a four-hundred-yard daylight
+sighting rather than an ambush** to honour §8's *a Stone Giant is not a first
+combat*.
+
+**The two numbers, reported as required.** **Five in-world days** (24 Feb –
+1 Mar). Sessions 1–10 averaged roughly **sixteen** a session. So the felt pace
+improved and **the calendar went backwards** — at five a session, 392 AW is
+~290 sessions out; at sixteen, ~90.
+
+**Lee's ruling: change nothing.** *"For one session, I am not worried about the
+number of days it covered. There will be variation in that and some of that is
+under our own control with how we choose to interact with each encounter. Let's
+not change anything related to the timeline for now. Let's see how the next
+couple of sessions play out."* **Pace stands. Tables stay. No compression.
+Re-check in a couple of sessions.**
+
+**What the players raised:**
+- **Pace felt better — all three.** This was the whole of the session-11 bet and
+  it landed.
+- **The encounter tables worked.** James's ask from session 11. *"They helped the
+  world feel more alive outside the city of Caldalus."* Counted as an improvement.
+- **Jamie had fun.** Some early confusion about what her spells could and could
+  not do — *Mending* wasn't hers, and hit point healing doesn't touch an
+  infection — but **taking *Lesser Restoration* that morning paid off and the
+  result was satisfying.** She still has not been in a fight.
+- **Nothing felt restricted.** No action anybody wanted was unavailable.
+- **Even with no combat, the session felt more interactive and more interesting.**
+
+**Direction.** The Stone Giant diplomacy thread **stays open**, with no
+commitment: *"I don't know how much we will follow through on it."* Build around
+it, do not build on it.
+
+**Changed as a result:** nothing structural. DM to hold the narration budget
+harder in the back half of a session, and to watch the spotlight across all
+three players rather than following whoever is talking.

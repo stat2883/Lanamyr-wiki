@@ -4,7 +4,7 @@
 **Race:** Wood Elf (male) · **Class:** Ranger · **Background:** Outlander
 **Age:** 45 (born 342 AW) — young adult by Wood Elf standards (42–62)
 **Twin brother of Sharii** — Alinar is the younger by a few minutes
-**Level:** 5
+**Level:** 6
 **Combat focus:** Dual-wielding melee, finesse weapons · Hunter (Colossus Slayer)
 
 ---
@@ -34,8 +34,8 @@ now **capped**. Every future ASI is free for a feat.
 - **Armor Class:** 16 (leather armor 11 + Dex 5)
 - **Initiative:** +5
 - **Speed:** 35 ft (Fleet of Foot)
-- **Hit Dice:** 5d10
-- **Hit Points:** **44**
+- **Hit Dice:** 6d10
+- **Hit Points:** **52**
 - **Passive Perception:** **16**
 
 ### Saving Throws
@@ -103,7 +103,7 @@ at this table rather than undead, since they are corrupted rather than raised.
 They dissolve to harmless black dust on death. They appear throughout Lanamyr,
 not only in this war.
 
-### Natural Explorer: Forest
+### Natural Explorer: Forest *(and Mountain at 6th — see Level 6)*
 In forest terrain: difficult terrain doesn't slow the group's travel; cannot
 become lost except by magic; remains alert to danger even while tracking,
 foraging, or navigating; can move stealthily at a normal pace when alone; finds
@@ -187,13 +187,33 @@ concentration. Proficiency bonus stays +2 until 5th.*
 
 ---
 
+## Class Features — Level 6
+
+### Second Favored Enemy
+**Giants** *(added at 6th)*. Advantage on Survival checks to track giants and on
+Intelligence checks to recall information about them. **Language gained: the Stone
+Giant tongue** — unnamed in the bible; logged in `../reference/lore-deltas.md`.
+*Sharii took the identical pair at 6th, by the player's choice; the brothers now
+have the same four languages.*
+
+### Second Favored Terrain
+**Mountain** *(added at 6th)*. The Tempest Peaks, the Darkened Slopes and the
+north draw. Between the two brothers the party now covers forest, mountain and
+Underdark.
+
+### Hit points
++8 (fixed average 6 + Con 2). **44 → 52.**
+*No new spell slots and no new spells known at 6th. Proficiency stays +3.*
+
+---
+
 ## Proficiencies
 
 - **Armor:** light, medium, shields
 - **Weapons:** simple, martial
 - **Tools:** one musical instrument — **unused.** Alinar does not play. The
   proficiency remains on the sheet but is never exercised.
-- **Languages:** Common, Aiwiya (Wood Elf), Ukuri (Dark Elf)
+- **Languages:** Common, Aiwiya (Wood Elf), Ukuri (Dark Elf), **the Stone Giant tongue** *(gained at 6th; unnamed in the bible)*
 
 ---
 

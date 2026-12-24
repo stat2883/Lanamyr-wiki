@@ -1585,3 +1585,30 @@ Greyhawk, which is exactly right for a ghost story. It also rhymes with the Wood
 Elves' belief about Heaven's Oak: this world already has a pattern of folk
 memory that is wrong in every particular and right in instinct.
 Confirmed lore already states that locals avoid the ruins of Rohl.
+
+### DECIDED ON THE CALL — LEG TWO STAYS AWAY FROM THE BURNT PLAINS ENTIRELY
+Too much gravity there: Karma is bound at the centre and the Abaculus lies
+beneath it, and one stray step puts the second book on top of the largest secret
+in the world. **The ruin goes somewhere else in Kimora**, and Greyhawk stays a
+name in a ghost story. Leg three gets the plains to itself.
+
+### HOW TO INTRODUCE THE RUIN WITHOUT NARRATOR EXPOSITION
+User's problem: explaining what the ruins are without the narrator simply
+telling the reader. **Solution — let a character get it wrong, then let another
+character half-correct it.**
+  - An old escapee tells it round a fire as a ghost story: a fire-god who burned
+    the city in a single night. Garbled, half myth, four centuries of retelling.
+  - Then quiet pushback — someone runs a hand over the stone and points out that
+    this did not burn. Something melted it.
+  - **The corrector should be a HERRINGER, not Balric** (user's call: Balric's
+    education would be limited). A Herringer is exactly who would know — these
+    are people who keep records nobody else bothers with. He sets it straight,
+    not all of it, just enough: a name, Greyhawk, and that the truth is stranger
+    than the legend. Then changes the subject.
+  - **Balric can be the one who ASKS.** He does not need to know. He only needs
+    to wonder.
+
+The reader gets the legend and the doubt in the same scene, and nobody has to
+lecture. It also makes the Herringers feel older and deeper than a smuggling
+ring — they remember what everyone else has forgotten, which quietly supports
+the standing question of what they are FOR after 413.

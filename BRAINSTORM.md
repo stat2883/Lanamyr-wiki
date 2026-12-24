@@ -1357,3 +1357,57 @@ If the simultaneous national strikes are what pull Tarik's forces outward while
 a small group goes in — the Marauders' shape at country scale — then the man
 running the outer half is Grimmon and the woman running the inner half is Mya.
 Two commanders, two halves of one plan, neither able to see the other work.
+
+---
+
+## VALERIA AND THE HERRINGERS (user, 2026-12-24)
+
+**User's intent:** Valeria would have a natural affinity toward the Herringers.
+She probably knows people in the organisation even if not Grimmon himself, and
+knows she can go to them for help when things worsen in Act Two.
+
+### BY THE BIBLE'S OWN DEFINITION, SHE ALREADY IS ONE
+Kingdoms_History, Herringers (tentative structure): "Not a formal society. There
+are no membership rolls, no initiation, and nothing to join. **A person is a
+Herringer because they did the work — gave money, hid someone, carried a
+message, opened a door.** Trust moves by personal vouching rather than by
+credentials." Their tentative function is "funders, organizers, and **providers
+of safe passage.**"
+
+Valeria hid people and ran an escape network for years. **She qualifies on every
+clause.** She may simply never use the word.
+She is also the live test case for a question Open_Questions already asks: "if
+membership is defined by deed rather than enrollment, who is entitled to attend
+the convocation and cast a vote, and how is that judged?"
+
+### IT SOLVES THE MECHANICAL PROBLEM OF HOW THE THREADS CONNECT
+Canon says Gralvin and Balric were "directed to Valeria shortly after" escaping,
+and that Mya was "pointed toward Valeria by **the same network.**" If Valeria's
+network is a Herringer cell, or cell-adjacent by vouching, then one structure
+explains all of it:
+  - Escaped slaves are routed to her through the cell chain — which is how
+    Gralvin and Balric arrive at all.
+  - Her worsening reports travel OUT along the same chain. **This is where
+    Grimmon's material comes from.** Canon has him telling Aer'Raenal and Mya
+    "firsthand stories of Tarik's atrocities" — firsthand accounts come from
+    people who escaped, and the people who escaped came through Valeria.
+  - Mya then comes back DOWN the same chain, to her door.
+
+**CONSEQUENCE: Mya is in Kimora because of Valeria.** The testimony that moved
+her to volunteer is testimony Valeria gathered. **Valeria summoned her own
+rescuer without ever having met her** — and then dies in the operation that
+testimony produced. That is a complete circuit, and it makes her the hinge of
+the entire book rather than a stop along Gralvin's road.
+
+### ONE CAUTION — DON'T COLLAPSE THEM ENTIRELY
+The Herringers are historically Iron-Dwarf-focused: Arrama resisted Bourbac's
+enslavement of Iron Dwarves, and Open_Questions frames their purpose as "if the
+Herringers exist to protect Iron Dwarves." Tarik enslaved BOTH Hillfolk humans
+and Iron Dwarves, so under him the Herringer cause and a human escape network
+share an enemy and overlap in clientele — natural alliance rather than identity.
+Worth keeping the distinction available.
+
+**It also sharpens the standing question of what the Herringers are FOR after
+413.** If under Tarik they functioned as a broad anti-slavery network rather
+than a narrowly dwarven one, the post-Tarik identity crisis is a question of
+scope, not just of purpose.

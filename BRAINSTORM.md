@@ -1482,3 +1482,106 @@ the difference the user described: Gralvin is a child INSIDE the first one and
 an adult OUTSIDE the second. The first happened to him; the second happens
 **because of what he and Valeria chose to do.** The rhyme is the point, and the
 variable is agency.
+
+---
+
+## MAP CHECK — DO ANY MAPS SHOW CITIES? (verified visually, 2026-12-24)
+
+**Essentially no — with exactly ONE exception.**
+
+Inspected all nine map images in `bible/maps/` (all 1568x784 except the biome
+legend).
+
+- **Lanamyr_Epoch1.jpg — THE ONE EXCEPTION.** It carries a labelled dot for
+  **ATRAL**, inside the Drasian Empire territory on northern Edura. The only
+  city marked on any map in the set.
+- **Lanamyr_Epoch3.jpg** — kingdom territories and kingdom names only: Andar,
+  Kimora, Fardar, Ellendale, Faelyn, Hellar, T'sarra, Felgard, plus the red
+  circle around the Malulo Archipelago. **No cities.**
+- **Lanamyr_Features.jpg** — mountain ranges, hills, deserts and named
+  geographic features only. **No cities.**
+- The remaining maps (Continents, Islands, Sundering, Temperature,
+  Precipitation, Biomes) are thematic overlays and carry no settlements;
+  Sundering's labelled points are race origins, not cities.
+
+**NOT ON ANY MAP:** Caldalus, Shatazaar, Rohl, Kuldor, Herrington, Adenburry,
+Broldendul, Jorvik, the Monowi Inn, the Tower of Grannel, the Nexus, the Burnt
+Plains — and Atral does not appear on the Epoch3 map even as ruins.
+
+**CONSEQUENCE FOR LEG TWO: placement is completely free.** Nothing constrains
+where Shatazaar, Gralvin's village, or the ruined waystation sit except the
+Kimoran border on the Epoch3 map. If settlements are ever wanted on a map, that
+is a separate piece of work.
+
+---
+
+## LEG TWO — ASSORTED, FROM THE CALL (2026-12-24)
+
+### LEG THREE TITLE — OPTIONS ONLY, NOT CHOSEN
+If the "Un-" pattern holds: **UNMADE** (he intends to unmake the gods, the
+Abaculus unmade him long ago, and the last of the old Diquyk is unmade too) and
+**UNDYING** as a darker runner-up (Greyhawk returned, Diquyk chasing godhood,
+and Mya outliving everyone). Unlit / Unbound / Unmade reads as a set.
+
+### TARIK — HOW MUCH CHARACTER DOES HE NEED?
+User's concern: avoiding a moustache-twirling villain without giving him a full
+arc he does not need, since the book is Gralvin's.
+- **Keep him INDIFFERENT rather than hateful.** Labour is labour — Hillfolk,
+  Iron Dwarves, whoever is nearest. Hatred would give him a cause a reader can
+  argue with; indifference is colder, and it makes people into tools.
+  **It also makes the Act Two burning land**, because it is the first time he
+  acts from feeling rather than arithmetic. That is how they know he is afraid.
+- Give him just enough to be real: a man who believes he is building something —
+  a strong Kimora, a grand palace, order out of chaos — and who would tell you
+  calmly that the slaves are a price worth paying.
+- Optional twist: a soft spot for the dwarves' WORK and none for the dwarves.
+  He loves the palace they built and does not care who died building it.
+- **Keep him largely offstage**, seen through edicts, raids and the palace going
+  up, so that when he finally appears in Act Three he is smaller than the
+  legend.
+
+### THE "MIDDLE BOOK FEELS SMALLER" PROBLEM
+User's worry: legs one and three are cosmic — gods, corruption, the end of the
+world — and leg two is local, so it may read as weaker beside them.
+**Answer: make it different rather than bigger, and lean in.** Unbound is the
+book about people — slaves, a village, a woman who dies for a man. The stakes
+are a heartbeat rather than a cosmos, and that contrast is a feature.
+**The real antagonist is not Tarik, it is the machine of slavery itself**, which
+is precisely why Tarik can be small. Gralvin's fight is with what was done to
+him.
+
+### THE QUIET THREAD TO THE LARGER STORY — THE BOW
+User likes Mya's introduction being tied to the **Bow of the Dales**. One small
+beat later: **Balric asks where she got it, and she will not answer.** Changes
+the subject. It is the only thing in the book she will not talk about. Nobody in
+the room knows why; every reader of Unlit does.
+Mya and Balric are already threads in themselves — Balric walks out of this book
+and into the next beside her — so the Bow plus one forward-pointing nod is
+enough. More than that and it stops being Gralvin's book.
+
+### THE RUINED-CITY NOD TO GREYHAWK — OPEN, LOCATION DELIBERATELY UNFIXED
+Idea: the escape network shelters people in ruins, because a network hides
+people where nobody goes. Somebody tells Gralvin, half joking, the story
+attached to the place, and **Greyhawk's name surfaces as a ghost story.** In
+this book it is folklore; in leg three it is a promise.
+
+**The user has declined to commit to ROHL specifically**, because the Burnt
+Plains sit right beside it and that is a different complication. Keep it loose:
+a ruin with a story attached, chosen later — Rohl, somewhere near the Burnt
+Plains, or somewhere new.
+
+**WHY THE COMPLICATION IS REAL, AND HOW IT COULD BECOME A FEATURE.** In 413 the
+Burnt Plains lie inside Kimora, Karma is bound at their centre, and the Abaculus
+is beneath them. A network hiding people in ruins nearby risks the second book
+blundering into the largest secret in the world. But a network that knows the
+ground would know exactly how far out is safe, and **there would be a line
+nobody crosses** — don't go out onto the dead ground, nothing grows there, and
+there is something gold-skinned out there that nobody can explain. That plants
+leg three without touching it, and it costs nothing.
+
+**REGISTER NOTE.** Rohl fell in 2165 of the 2nd Epoch — over four hundred years
+before 413 AW — so ordinary Kimorans would carry a degraded folk version of
+Greyhawk, which is exactly right for a ghost story. It also rhymes with the Wood
+Elves' belief about Heaven's Oak: this world already has a pattern of folk
+memory that is wrong in every particular and right in instinct.
+Confirmed lore already states that locals avoid the ruins of Rohl.

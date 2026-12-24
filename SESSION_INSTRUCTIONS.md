@@ -61,10 +61,21 @@ layer. Tracked content is:
 - `archive/` — browsable copy of each bible version (see §6)
 - `README.md` — short description of the repo
 - `CHANGELOG.md` — lore-focused record of what changed in each version (see §6)
+- `BRAINSTORM.md` — non-canon idea list (see below)
 - `SESSION_INSTRUCTIONS.md` — this file
 
 Do **not** create Jekyll or site scaffolding — layouts, nav data, stylesheets,
 per-topic HTML pages, and so on — unless explicitly asked to rebuild a wiki.
+
+`BRAINSTORM.md` holds working notes from verbal brainstorming. The first batch
+came out of a long road trip on 2026-12-24, with the user talking ideas through
+by voice rather than building lore in the usual way, so the file is wide-ranging
+and conversational by nature. **Nothing in it is canon.** It is a staging area:
+ideas sit there until the user explicitly promotes them, and promotion then
+follows §5–7 like any other change. Do not treat anything in that file as
+established, and do not reconcile the bible against it. Read it when the user
+wants to carry on a thread recorded there — it is **not** part of the session
+start read in §1, and it is **not** part of bible versioning or the archive.
 
 ---
 
@@ -95,6 +106,9 @@ Full descriptions of each are in `Lanamyr_01_Maps_Reference.txt`.
 - **Confirmed lore is locked in.** Do not contradict, quietly reinterpret, or
   "improve" it.
 - **Tentative lore is flagged as such** and remains subject to change.
+- **Brainstorm material is not lore at all.** `BRAINSTORM.md` sits below
+  tentative — unpromoted ideas carrying no standing until the user says
+  otherwise. See §2.
 
 ---
 

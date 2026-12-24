@@ -1411,3 +1411,74 @@ Worth keeping the distinction available.
 413.** If under Tarik they functioned as a broad anti-slavery network rather
 than a narrowly dwarven one, the post-Tarik identity crisis is a question of
 scope, not just of purpose.
+
+---
+
+## LEG TWO — ACTS ONE AND TWO, REFINED (user, 2026-12-24)
+
+User's position: **Act One is solid. Act Three is established enough for now.**
+Act Two needed its trigger, which is below.
+
+### ACT ONE — OPENING ON GRALVIN
+- Early chapters: quiet village life in Kimora, ending with the children taken.
+- **Open on GRALVIN, not Balric.** It is his book, and seeing him at seven
+  before anything is taken is what makes the crown at the end mean something.
+- **They were not from the same village** (confirmed canon), so the opening
+  follows one village only. Balric is met later, and **the reader meets him the
+  way Gralvin does — a stranger first.**
+
+**A CANON NOTE THAT IMPROVES THE OPENING.** Tarik took the throne in 386 and
+Gralvin's village falls in 394 — eight years into a regime that was already
+raiding and enslaving. So this is **not an idyll interrupted.** It is a place
+that has been hearing rumours for years and hoping it would not be them. Write
+dread rather than innocence: the adults know what is coming and have probably
+argued about whether to leave, and a seven-year-old does not understand why his
+parents are tense. That is a stronger first chapter than peace shattered.
+
+### HOW GRALVIN AND BALRIC MEET — A PROPOSAL THAT SOLVES SEVERAL THINGS
+Canon: Balric was enslaved as a MANUAL LABOURER, Gralvin as a GLADIATOR, from
+different villages, met within the slave system, circumstances UNDECIDED. The
+puzzle is that they sit in different parts of the machine.
+
+**Cleanest answer: Gralvin begins as a labourer too.** He is seven — far too
+young to fight. The Act One ladder noted earlier runs child in the pens →
+labour → trained → fighting → escape. So he hauls alongside Balric for years and
+is then pulled out of the labour force into the arena.
+
+Why that is worth a lot:
+  - **Balric is the only person alive who knew Gralvin before the arena.** Mya
+    never did. Valeria never did. He watched a boy get taken away into it and
+    watched what came back.
+  - It explains the bond without inventing anything.
+  - **And it ties Act One to the Act Three raid.** Confirmed lore says the Iron
+    Dwarves built the Palace of Shatazaar. If that labour force is the palace
+    construction, then Balric knows the building too — **the boy hauling stone
+    for Shatazaar is the man breaking into it at twenty-eight.** Pairs directly
+    with the suggested Iron Dwarf on the raid team.
+
+### ACT TWO — THE THRESHOLD TARIK CROSSES
+**Tarik works out that villages have been hiding escapees. He picks one that
+helped, and burns it to the ground as a lesson.** That is the night Valeria
+sends word to the Herringers.
+
+It does three things at once:
+  - **It is her fault in her own eyes**, so she cannot sit on it.
+  - **It tells her the network has been found out**, so time is short.
+  - **For Gralvin it is his own village burning again** — this time as a grown
+    man, watching from outside.
+
+**A CANON DETAIL THAT SHARPENS IT INTO A READABLE SIGNAL.** In 394 Tarik was
+raiding villages to TAKE people; that was policy, and the economy of his reign
+runs on slave labour. Burning a village and taking nobody is a different act in
+kind — punishment rather than harvest, and economically irrational for him.
+**The characters can read that: Tarik has stopped collecting and started
+erasing, which means he is frightened.** A frightened Tarik is both more
+dangerous and more vulnerable, and that is a real reason for "enough is enough"
+rather than simply a worse atrocity.
+
+**REPETITION GUARD — STATE IT AS DELIBERATE.** Two burned villages, one at the
+start and one at the midpoint, could read as a repeat. What saves it is exactly
+the difference the user described: Gralvin is a child INSIDE the first one and
+an adult OUTSIDE the second. The first happened to him; the second happens
+**because of what he and Valeria chose to do.** The rhyme is the point, and the
+variable is agency.
